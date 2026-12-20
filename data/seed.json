@@ -37,7 +37,6 @@
     "meridian-abandon-ship",
     "memory-heist",
     "tiny-truss-co",
-    "headline-detective",
     "gridkeeper",
     "lamplight-point",
     "sorted-recycling-sorter",
@@ -45,7 +44,6 @@
     "rewild",
     "before-the-tide",
     "alembic-works",
-    "cargo-knots",
     "sixty-four-golden-discs",
     "the-sand-reckoner",
     "the-queens-garden",
@@ -53,9 +51,6 @@
     "the-lamplighter-of-konigsberg",
     "labyrinth-of-daedalus",
     "ferry-tales",
-    "the-wind-trade",
-    "bread-and-circuses",
-    "mossbrook-snail-derby",
     "two-scoops-please",
     "pop-post",
     "flapjack-weather",
@@ -64,7 +59,6 @@
     "squeaky-peek",
     "pleat-and-steam",
     "alembic-works-2",
-    "dyers-vat",
     "picnic-pack",
     "spice-shelf",
     "trickle-and-bloom",
@@ -78,12 +72,10 @@
     "find-dermot-2",
     "squeaky-peek-party",
     "ice-road",
-    "echo-crossing",
     "drawbridge-rush",
     "living-bridge",
     "meet-me-halfway",
     "one-plank-short",
-    "gravity-swap",
     "who-flops-first",
     "yeet-the-teeth",
     "sneeze-rocket"
@@ -304,23 +296,6 @@
       "addedAt": "2026-12-15T22:30:00Z"
     },
     {
-      "id": "headline-detective",
-      "title": "The Headline Detective",
-      "url": "https://kallejandersson.github.io/newsdetective/",
-      "releaseDate": "2026-12-15",
-      "description": "Fake-news detective puzzle for all ages: spend limited leads checking sources, writers, photos, other reports and quotes, then expose the one made-up story with evidence. 10 cases, all outlets invented.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T22:10:00Z"
-    },
-    {
       "id": "gridkeeper",
       "title": "Gridkeeper",
       "url": "https://kallejandersson.github.io/gridbalancer/",
@@ -444,24 +419,6 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-15T23:05:00Z"
-    },
-    {
-      "id": "cargo-knots",
-      "title": "Cargo Knots",
-      "url": "https://kallejandersson.github.io/supplychain/",
-      "releaseDate": "2026-12-15",
-      "description": "Supply chain routing puzzle: draw routes for container ships through one-ship-a-day canals, straits and rail links, then sail day by day. Storms, droughts and a freighter wedged in a canal close lanes; breaking news pauses the voyage so you can reroute. Every ship must make its due day; stars for cost vs par. 10 levels.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "no",
-      "categories": [
-        "Puzzle",
-        "Strategy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T23:10:00Z"
     },
     {
       "id": "sixty-four-golden-discs",
@@ -588,60 +545,6 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-16T07:40:00Z"
-    },
-    {
-      "id": "the-wind-trade",
-      "title": "The Wind Trade",
-      "url": "https://kallejandersson.github.io/windtrade/",
-      "releaseDate": "2026-12-16",
-      "description": "Betting incremental set in the Dutch tulip mania (Haarlem, winter 1636, pretend guilders only). Grow a garden, and at every auction bell wager on five real 1630s bulbs (Gouda to Semper Augustus): Rise or Fall, with leverage up to 25x. The fever lifts prices and payouts until the market breaks: rise bets are wiped, fall bets pay big, paper guilders lose two thirds. Bank at the Wisselbank and retire in time for heirloom bulbs, spend them in the Hortus, and grow the Black Tulip to finish (about 1.5 to 2 hours).",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Idle / incremental",
-        "Strategy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-16T12:45:00Z"
-    },
-    {
-      "id": "bread-and-circuses",
-      "title": "Bread & Circuses",
-      "url": "https://kallejandersson.github.io/circus/",
-      "releaseDate": "2026-12-16",
-      "description": "Incremental betting game at the Circus Maximus (play money only). Back one of the four chariot factions and run its stable: you know your horses' true form, the bookmakers learn it race by race, so every upgrade opens a window of good odds. Felix the tout brings gossip, let-it-ride streaks multiply, and the betting scribe bets while you are away. Climb from Plebeian to Equestrian and Senator (the real Roman census) to Consul, then buy the Empire at the Praetorian auction of AD 193 and found ever richer dynasties.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Idle / incremental",
-        "Strategy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-16T12:50:00Z"
-    },
-    {
-      "id": "mossbrook-snail-derby",
-      "title": "The Mossbrook Snail Derby",
-      "url": "https://kallejandersson.github.io/snailderby/",
-      "releaseDate": "2026-12-16",
-      "description": "Cozy betting incremental made for phones (pretend seeds only, no real money). Village snails race every few seconds and you bet seeds; the frog bookie prices odds from speed alone and keeps a cut, so blind betting slowly loses. Learn each snail's favourite weather and mood (Form Book, Snail Whisperer, the Old Tortoise's star) to beat him. Race and breed your own snails for purses and idle income, buy licenses up eight meets from the Puddle Dash (bets up to 250) to the Moonlight Derby (quadrillions), and hold a Festival of Shells to prestige. About an hour to the Moonlight Derby.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Idle / incremental",
-        "Cozy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-16T13:00:00Z"
     },
     {
       "id": "two-scoops-please",
@@ -788,25 +691,6 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-16T21:10:00Z"
-    },
-    {
-      "id": "dyers-vat",
-      "title": "The Dyer's Vat",
-      "url": "https://kallejandersson.github.io/dyersvat/",
-      "releaseDate": "2026-12-17",
-      "description": "Puzzle-idle dyeing game in the spirit of The Alembic Works, made for phones. Pour woad, madder, weld, oak gall and alum into the vat to discover 28 named shades from riddles in the pattern book. Proportions matter: madder and weld is Orange, but two madder and one weld is Scarlet. The vat shows your mix's colour, and a wrong mix makes a muddy rag. Then buy fields, hire dyers to mix the shades you know, chase the market's colour of the moment and save up for the great vat to dye the King's Banner.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Idle / incremental",
-        "Cozy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-17T07:00:00Z"
     },
     {
       "id": "picnic-pack",
@@ -1042,24 +926,6 @@
       "addedAt": "2026-12-18T08:00:00Z"
     },
     {
-      "id": "echo-crossing",
-      "title": "Echo Crossing",
-      "url": "https://kallejandersson.github.io/echocrossing/",
-      "releaseDate": "2026-12-18",
-      "description": "Bridge upkeep puzzle (bridge idea 5). USP: you never build the bridge, you keep it alive. Pip crosses the same rope bridge there and back again and again, and every step wears the plank Pip lands on, so wear piles up on the same planks. Between crossings you tap a plank to fix it (costs coins) and drag planks to swap them so worn ones sit where Pip won't step next. You can see the next route coming: footprints, blinking wear dots and a see-through 'echo' Pip hopping it. Gaits: walk, hop, skip, leap, heavy bag (wears 2). Planks: wood, stone (sturdy, can't move), vine (grows back). 24 levels with a hand-guided start, daily crossing with streak + grace day, 10 badges, share result, stars, friend leaderboard. A fall is a splash that rewinds the crossing, no fail state. Phone first.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Cozy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-18T07:30:00Z"
-    },
-    {
       "id": "drawbridge-rush",
       "title": "Drawbridge Rush",
       "url": "https://kallejandersson.github.io/drawbridge/",
@@ -1131,24 +997,6 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-18T07:30:00Z"
-    },
-    {
-      "id": "gravity-swap",
-      "title": "Gravity Swap",
-      "url": "https://kallejandersson.github.io/gravityswap/",
-      "releaseDate": "2026-12-18",
-      "description": "Bridge builder where the test changes direction. Sky sheep walk from island to island over your planks, and halfway through the herd gravity flips upside down or swings sideways. The sheep cling on with sticky hooves, so every beam that was pushed is now pulled: ropes (pull only) hung from above let the bridge fall up unless it is tied down too. 10 sky islands (flip, sideways, double flip, rams, uneven islands, spin cycle), plank/rod/rope, coins and par for stars. Upright phone layout with magnifier, dotted blueprints with a hand on the first islands, Daily Island (same seeded gap for everyone, streak with grace day), 11 badges, friend challenge links (#c=island.coins) and the friend leaderboard.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Simulation"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-18T07:00:00Z"
     },
     {
       "id": "who-flops-first",
