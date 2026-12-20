@@ -243,7 +243,7 @@ test('query filters and sorts', () => {
   assert.deepStrictEqual(S.query(d, { text: 'dermot' }).map(g => g.id).slice(0, 1), ['find-dermot']);
   const titles = S.query(d, {}, 'title').map(g => g.title);
   assert.deepStrictEqual(titles, titles.slice().sort((a, b) => a.localeCompare(b)));
-  assert.ok(titles.indexOf('BIOSTACK') < titles.indexOf('Udda Ut'));
+  assert.ok(titles.indexOf('BIOSTACK') < titles.indexOf('Odd Duck Out'));
 });
 
 test('normalize fills in a missing or broken file', () => {
