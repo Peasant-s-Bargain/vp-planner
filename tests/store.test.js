@@ -98,6 +98,31 @@ test('ranking: two friends reordering at once both take effect', () => {
   assert.strictEqual(new Set(d.ranking).size, N);
 });
 
+test('ranking: set automatically from ratings and plays', () => {
+  const base = S.normalize({ games: [
+    { id: 'old', title: 'Old' }, { id: 'loved', title: 'Loved' }, { id: 'played', title: 'Played' },
+    { id: 'meh', title: 'Meh' }, { id: 'fluke', title: 'Fluke' }
+  ] });
+  base.games[1].ratings = { a: { score: 5 }, b: { score: 5 }, c: { score: 4 } };
+  base.games[3].ratings = { a: { score: 1 } };
+  base.games[4].guestRatings = { v1: { name: 'x', score: 5 }, v2: { name: 'y', score: 1, hidden: true } };
+  const played = S.mostPlayed({ games: { played: { total: [60] }, loved: { total: [2] } } }, base.games.map(g => g.id));
+  const rows = S.rankScores(base, played);
+  assert.deepStrictEqual(rows.map(r => r.id), ['played', 'loved', 'fluke', 'old', 'meh'], 'the most played game, then the best rated');
+  assert.strictEqual(rows.find(r => r.id === 'fluke').votes, 1, 'hidden guest ratings do not count');
+  assert.strictEqual(rows.find(r => r.id === 'played').playsPart, 1);
+  assert.strictEqual(rows.find(r => r.id === 'old').playsPart, 0);
+  const d = S.autoRank(base, played);
+  assert.deepStrictEqual(d.ranking, rows.map(r => r.id));
+  assert.strictEqual(S.rankOf(d, 'meh'), 5);
+  assert.deepStrictEqual(S.query(d, {}, 'rank').map(g => g.id), d.ranking);
+  // Before the plays arrive, ratings alone decide and ties keep the added order.
+  assert.deepStrictEqual(S.autoRank(base, null).ranking, ['loved', 'fluke', 'old', 'played', 'meh']);
+  // Every real game gets exactly one place.
+  const real = S.autoRank(seed, null).ranking;
+  assert.strictEqual(new Set(real).size, N);
+});
+
 test('priority: set, filter and sort', () => {
   let d = S.editGame('mazejogger', { priority: 'Must have' }).apply(seed);
   d = S.editGame('udda-ut', { priority: 'Low' }).apply(d);
