@@ -13,6 +13,10 @@ if (!seedFile) {
   process.exit(0);
 }
 const seed = JSON.parse(fs.readFileSync(path.join(dataDir, seedFile), 'utf8'));
+// planner.json keeps ranking in the order games were added; the public seed.json has the
+// automatic order. The move tests below start from the added order either way.
+if (seedFile === 'planner.json') assert.deepStrictEqual(seed.ranking, seed.games.map(g => g.id));
+seed.ranking = seed.games.map(g => g.id);
 const N = seed.games.length;
 // The real data file holds the team's own ratings; rating tests start without them.
 const unrated = S.normalize(seed);
