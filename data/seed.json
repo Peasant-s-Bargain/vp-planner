@@ -64,6 +64,7 @@
     "morning-brook",
     "pebble-lane",
     "one-plank-short",
+    "catch-jack",
     "memory-heist",
     "who-flops-first",
     "alembic-works",
@@ -78,8 +79,7 @@
     "picnic-pack",
     "spice-shelf",
     "loppisladan",
-    "many-tomorrows",
-    "catch-jack"
+    "many-tomorrows"
   ],
   "games": [
     {
@@ -1057,10 +1057,10 @@
     },
     {
       "id": "catch-jack",
-      "title": "Catch Jack!",
+      "title": "Fånga Jack!",
       "url": "https://kallejandersson.github.io/catchjack/",
       "releaseDate": "2026-12-21",
-      "description": "Kids' bike chase (ages 7-10, phone). Ride as Leah on her red bike up a Swedish gravel road and catch big brother Jack before he gets home. Slide a finger to steer; Leah pedals by herself. Grab Swedish candy (Plopp, Kexchoklad, Ahlgrens bilar, Pim Pim, Tutti Frutti) for speed bursts, dodge puddles, rocks and branches (they only slow you), and ring the bell to make Jack wobble. 5 rides: Forest road, Birch lane, Boulder meadow, Mossy woods, Race home to the red house. Stars for catching him early. English / Swedish.",
+      "description": "Kids' bike chase (ages 7-10, phone, all in Swedish). Ride as Leah on her red bike up a Swedish gravel road and catch big brother Jack before he gets home. Slide a finger to steer; Leah pedals by herself. Grab Swedish candy drawn like the real packs (Plopp, Kexchoklad, Ahlgrens bilar, Pim Pim, Tutti Frutti) for speed bursts. Watch out for squirrels and rabbits running across, rocks and holes (they only slow you). Ring the bell to make Jack wobble. 10 rides from Skogsvägen to Hem till röda huset (lake, mushroom forest, evening sun, first snow, big hills). Stars for catching him early.",
       "status": "Prototype",
       "priority": "",
       "mobile": "yes",
