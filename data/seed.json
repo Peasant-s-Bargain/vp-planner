@@ -47,6 +47,7 @@
     "night-bus",
     "drawbridge-rush",
     "biostack",
+    "tiokompisarna",
     "sixty-four-golden-discs",
     "sneeze-rocket",
     "the-lamplighter-of-konigsberg",
@@ -86,8 +87,7 @@
     "spice-shelf",
     "loppisladan",
     "many-tomorrows",
-    "odd-machine",
-    "tiokompisarna"
+    "odd-machine"
   ],
   "games": [
     {
@@ -1210,7 +1210,7 @@
       "title": "Tiokompisarna",
       "url": "https://kallejandersson.github.io/tiokompisarna/",
       "releaseDate": "2026-12-23",
-      "description": "Swedish maths game for kids aged 5-8 (all text in Swedish, no sound). Every number is a little creature looking for the friend that is missing, in a cozy evening village. Houses for 3 to 10, with the tiokompisar (9-1, 8-2, 7-3, 6-4, 5-5) as the goal: find the friend, guess how many hide under the blanket, pair everyone up. Three difficulty levels, no timer: a wrong tap gives a kind hint and another try.",
+      "description": "Swedish maths game for kids aged 5-8 (all text in Swedish, no sound). Every number is a little creature looking for the friend that is missing, in a cozy evening village. Houses for 5 to 10 and a random one, with the tiokompisar (9-1, 8-2, 7-3, 6-4, 5-5) as the goal: find the friend, guess how many hide under the blanket, pair everyone up. Three difficulty levels, no timer: a wrong tap gives a kind hint and another try.",
       "status": "Prototype",
       "priority": "",
       "mobile": "yes",
