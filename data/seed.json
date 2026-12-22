@@ -79,7 +79,13 @@
     "picnic-pack",
     "spice-shelf",
     "loppisladan",
-    "many-tomorrows"
+    "many-tomorrows",
+    "odd-machine",
+    "market-scales",
+    "stepping-stones",
+    "night-bus",
+    "cafe-regulars",
+    "grandmas-quilt"
   ],
   "games": [
     {
@@ -1071,6 +1077,112 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-21T16:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "odd-machine",
+      "title": "The Odd Machine",
+      "url": "https://kallejandersson.github.io/oddmachine/",
+      "releaseDate": "2026-12-22",
+      "description": "Pattern puzzle prototype for one thumb. Things go into a funny machine and come out changed. Watch a few examples, work out the hidden rule and pick what comes out next, three times in a row. 30 machines: colours, shapes, how many, rows of balls and numbers, and later machines that remember what went in before. A wrong guess shows the real answer, so it becomes a new clue. Stars for few mistakes.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T08:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "market-scales",
+      "title": "Market Scales",
+      "url": "https://kallejandersson.github.io/marketscales/",
+      "releaseDate": "2026-12-22",
+      "description": "Maths and logic prototype for one thumb. A market stall with a balance scale: earlier weighings show what fruit weighs the same (1 melon = 2 pears, 1 pear = 2 strawberries). Fill the empty side so it balances, then press Weigh. The scale is locked until then, and you get three weighings. 30 levels: swapping fruit, iron weights in kilos, tilted scales with heavier/lighter clues. Every level can be worked out from its clues.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T08:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "stepping-stones",
+      "title": "Stepping Stones",
+      "url": "https://kallejandersson.github.io/steppingstones/",
+      "releaseDate": "2026-12-22",
+      "description": "Mental arithmetic prototype for one thumb. Hop a frog across numbered stones so the sum is exactly the number on the far bank. Stones sink behind you, so plan the route first. 30 rivers: adding, open water, red stones that take away, purple stones that double, and a fly to eat on the way. Going back costs stars.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T08:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "night-bus",
+      "title": "Night Bus",
+      "url": "https://kallejandersson.github.io/nightbus/",
+      "releaseDate": "2026-12-22",
+      "description": "Memory game (prototype). Animals hop on and off a red night bus at every stop, then the lights go out and only their eyes show: tap who is still on board. 24 nights that add foggy windows, look-alikes in different scarves, riders who come back, and other questions (who got off, first on first tapped). Three hearts, stars per night.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T08:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "cafe-regulars",
+      "title": "Café Regulars",
+      "url": "https://kallejandersson.github.io/caferegulars/",
+      "releaseDate": "2026-12-22",
+      "description": "Memory game (prototype). Café guests order in pictures; serve them all from memory while they swap seats, change their minds, want \"the same as them\" or hide behind newspapers and move. Five regulars have a usual that you must remember from day to day. 24 days, three hearts, stars per day.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T08:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "grandmas-quilt",
+      "title": "Grandma's Quilt",
+      "url": "https://kallejandersson.github.io/quilt/",
+      "releaseDate": "2026-12-22",
+      "description": "Pattern game (prototype). A quilt is missing patches: work out the pattern and sew in the right one. Stripes, diagonals, mirrors, turning shapes and rows that add up, plus moth quilts where one patch is wrong. 24 levels with new quilts every time, each checked to have only one answer. Three hearts, stars per quilt.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T08:00:00.000Z",
       "addedBy": "Claude"
     }
   ]
