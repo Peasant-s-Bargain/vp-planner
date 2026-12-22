@@ -63,6 +63,8 @@
     "fleece-to-fortune",
     "gridkeeper",
     "burrow",
+    "cafe-regulars",
+    "bokstavsmasken",
     "pop-post",
     "stepping-stones",
     "fossiljakt",
@@ -70,8 +72,6 @@
     "morning-brook",
     "pebble-lane",
     "one-plank-short",
-    "cafe-regulars",
-    "bokstavsmasken",
     "memory-heist",
     "who-flops-first",
     "alembic-works",
@@ -86,7 +86,8 @@
     "spice-shelf",
     "loppisladan",
     "many-tomorrows",
-    "odd-machine"
+    "odd-machine",
+    "tiokompisarna"
   ],
   "games": [
     {
@@ -1202,6 +1203,24 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-22T18:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "tiokompisarna",
+      "title": "Tiokompisarna",
+      "url": "https://kallejandersson.github.io/tiokompisarna/",
+      "releaseDate": "2026-12-23",
+      "description": "Swedish maths game for kids aged 5-8 (all text and speech in Swedish). Every number is a little creature looking for the friend that is missing, in a cozy evening village. Houses for 3 to 10, with the tiokompisar (9-1, 8-2, 7-3, 6-4, 5-5) as the goal: find the friend, guess how many hide under the blanket, pair everyone up. Three difficulty levels, no timer: a wrong tap gives a kind hint and another try.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-22T23:00:00.000Z",
       "addedBy": "Claude"
     }
   ]
