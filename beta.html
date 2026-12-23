@@ -3,89 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Beta test · VB Arcade</title>
-  <link rel="stylesheet" href="css/planner.css">
-  <link rel="stylesheet" href="css/trends.css">
-  <link rel="stylesheet" href="css/beta.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap">
-  <link rel="stylesheet" href="css/retro.css">
-  <!-- VB icons -->
+  <title>VB Arcade</title>
+  <!-- The public vp-planner address sends everyone to the planner on the site where the games are,
+       because only that page can read the player's name. The sync workflow publishes this file as
+       vp-planner's index.html, beta.html and trends.html. The page, anything after ? and the
+       #section come along. -->
+  <script>
+    (function () {
+      var page = (/\/(beta|trends)\.html$/.exec(location.pathname) || [''])[0].slice(1);
+      location.replace('https://kallejandersson.github.io/planner/' + page + location.search + location.hash);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://kallejandersson.github.io/planner/"></noscript>
+  <link rel="canonical" href="https://kallejandersson.github.io/planner/">
   <link rel="icon" type="image/png" sizes="32x32" href="icons/vb-32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="icons/vb-192.png">
   <link rel="apple-touch-icon" href="icons/vb-180.png">
-  <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#ff53a6">
-  <meta name="apple-mobile-web-app-title" content="VB Arcade">
-  <!-- /VB icons -->
+  <!-- Link previews in chats read these without following the forward -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VB Arcade">
+  <meta property="og:title" content="VB Arcade">
+  <meta property="og:description" content="Free games to play in your browser and on your phone.">
+  <meta property="og:url" content="https://peasant-s-bargain.github.io/vp-planner/">
+  <meta property="og:image" content="https://peasant-s-bargain.github.io/vp-planner/icons/vb-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
-  <header class="topbar">
-    <h1><a class="home" href="./">VB Arcade</a> · Beta test</h1>
-    <a class="btn ghost" href="./">← Back to VB Arcade</a>
-  </header>
-
-  <!-- Shown until the signed-in member's data has loaded. The beta plan lives in
-       the private repository, so guests never receive it. -->
-  <main class="trends" id="gate">
-    <section class="card gate-card">
-      <h2 id="gate-title">Loading…</h2>
-      <p id="gate-text" class="muted"></p>
-      <p><a class="btn primary" href="./" id="gate-link" hidden>Sign in on the planner</a></p>
-    </section>
-  </main>
-
-  <div id="content" hidden>
-    <nav class="tabs" id="tabs" role="tablist" aria-label="Sections">
-      <a role="tab" href="#overview" data-tab="overview">🏠 Overview</a>
-      <a role="tab" href="#games" data-tab="games">📱 The 10 games</a>
-      <a role="tab" href="#questions" data-tab="questions">📝 Questions</a>
-      <a role="tab" href="#valuable" data-tab="valuable">💎 Most valuable</a>
-      <a role="tab" href="#run" data-tab="run">🚀 Run it</a>
-    </nav>
-
-    <main class="trends">
-      <section class="pane" id="pane-overview" role="tabpanel">
-        <h2>🧪 Beta test on Google Play</h2>
-        <p class="lead" id="intro"></p>
-        <div class="summary" id="sum-overview"></div>
-        <div class="timeline" id="timeline"></div>
-        <h3 class="sub">Google Play rules to plan for</h3>
-        <div class="mech-grid" id="play-rules"></div>
-        <p class="muted small" id="updated"></p>
-      </section>
-
-      <section class="pane" id="pane-games" role="tabpanel" hidden>
-        <h2>📱 The 10 games for the first beta</h2>
-        <div class="summary" id="sum-games"></div>
-        <div class="beta-games" id="game-list"></div>
-        <h3 class="sub">Waiting for a later wave</h3>
-        <ul class="later" id="later-list"></ul>
-      </section>
-
-      <section class="pane" id="pane-questions" role="tabpanel" hidden>
-        <h2>📝 The questionnaire</h2>
-        <div class="summary" id="sum-questions"></div>
-        <div id="stage-list"></div>
-      </section>
-
-      <section class="pane" id="pane-valuable" role="tabpanel" hidden>
-        <h2>💎 The most valuable input</h2>
-        <div class="summary" id="sum-valuable"></div>
-        <h3 class="sub">Measure without asking</h3>
-        <div class="mech-grid" id="measure-list"></div>
-      </section>
-
-      <section class="pane" id="pane-run" role="tabpanel" hidden>
-        <h2>🚀 How to run the test</h2>
-        <ol class="steps run" id="run-list"></ol>
-      </section>
-    </main>
-  </div>
-
-  <script src="js/github.js"></script>
-  <script src="js/beta.js"></script>
+<body style="font: 18px/1.5 system-ui, sans-serif; text-align: center; padding: 20vh 16px 0; background: #dff3ff; color: #2a2470">
+  <p>VB Arcade has moved. <a href="https://kallejandersson.github.io/planner/">Open VB Arcade</a></p>
 </body>
 </html>
