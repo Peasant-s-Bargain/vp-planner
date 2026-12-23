@@ -70,6 +70,7 @@
     "burrow",
     "cafe-regulars",
     "bokstavsmasken",
+    "draw-the-line",
     "putt-it-there",
     "little-big-bang",
     "who-flops-first",
@@ -85,7 +86,6 @@
     "fish-in-a-fish",
     "chill-hill",
     "beat-the-grumps",
-    "draw-the-line",
     "belly-curling",
     "moo-meets-quack",
     "memory-heist",
@@ -106,49 +106,7 @@
       "id": "start",
       "label": "Today's suggestions",
       "icon": "⭐",
-      "games": [
-        "night-bus",
-        "mazejogger",
-        "cotton-candy-toss",
-        "sock-line",
-        "find-dermot",
-        "two-scoops-please",
-        "who-flops-first"
-      ],
-      "since": "2026-12-23",
-      "next": [
-        "pop-post",
-        "jam-jar-jumble",
-        "squeaky-peek",
-        "yeet-the-teeth",
-        "picnic-pack",
-        "market-scales",
-        "flapjack-weather",
-        "grandmas-quilt",
-        "stepping-stones",
-        "spice-shelf",
-        "sneeze-rocket",
-        "trickle-and-bloom",
-        "cafe-regulars",
-        "ferry-tales",
-        "odd-machine",
-        "drawbridge-rush",
-        "morning-brook",
-        "the-river-turtle",
-        "one-plank-short",
-        "hedgelight",
-        "dust-bunny",
-        "fish-in-a-fish",
-        "chill-hill",
-        "beat-the-grumps",
-        "backseat-grandma",
-        "soup-delivery-gp",
-        "draw-the-line",
-        "putt-it-there",
-        "belly-curling",
-        "little-big-bang",
-        "moo-meets-quack"
-      ]
+      "games": []
     },
     {
       "id": "quick",
@@ -1602,5 +1560,31 @@
       "addedAt": "2026-12-23T21:20:00.000Z",
       "addedBy": "Claude"
     }
-  ]
+  ],
+  "suggested": {
+    "2026-12-23": [
+      "biostack",
+      "pleat-and-steam",
+      "fleece-to-fortune",
+      "pop-post",
+      "who-flops-first",
+      "odd-machine"
+    ],
+    "2026-12-24": [
+      "before-the-tide",
+      "grandmas-quilt",
+      "flapjack-weather",
+      "stepping-stones",
+      "sock-line",
+      "draw-the-line"
+    ],
+    "2026-12-25": [
+      "the-river-turtle",
+      "ice-road",
+      "ferry-tales",
+      "thimble-croft",
+      "tiny-truss-co",
+      "rewild"
+    ]
+  }
 }
