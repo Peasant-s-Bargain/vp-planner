@@ -40,6 +40,7 @@
     "night-bus",
     "ferry-tales",
     "trickle-and-bloom",
+    "little-big-bang",
     "flapjack-weather",
     "tiny-truss-co",
     "the-peasants-bargain",
@@ -49,6 +50,7 @@
     "squeaky-peek",
     "alembic-works-2",
     "biostack",
+    "fleece-to-fortune",
     "drawbridge-rush",
     "the-lamplighter-of-konigsberg",
     "labyrinth-of-daedalus",
@@ -64,20 +66,18 @@
     "thimble-croft",
     "ice-road",
     "stepping-stones",
+    "putt-it-there",
     "plank-by-plank",
-    "fleece-to-fortune",
     "gridkeeper",
+    "pleat-and-steam",
     "burrow",
     "cafe-regulars",
     "bokstavsmasken",
     "draw-the-line",
-    "putt-it-there",
-    "little-big-bang",
     "who-flops-first",
     "alembic-works",
     "fossiljakt",
     "rewild",
-    "pleat-and-steam",
     "morning-brook",
     "pebble-lane",
     "one-plank-short",
@@ -97,6 +97,10 @@
     "loppisladan",
     "many-tomorrows",
     "soup-delivery-gp",
+    "knock-it-off",
+    "sofa-so-good",
+    "going-up",
+    "royal-flush",
     "the-sand-reckoner",
     "living-bridge",
     "meet-me-halfway"
@@ -138,7 +142,11 @@
         "putt-it-there",
         "belly-curling",
         "little-big-bang",
-        "moo-meets-quack"
+        "moo-meets-quack",
+        "knock-it-off",
+        "sofa-so-good",
+        "going-up",
+        "royal-flush"
       ]
     },
     {
@@ -147,7 +155,9 @@
       "icon": "🎉",
       "solo": [
         "find-dermot",
-        "squeaky-peek"
+        "squeaky-peek",
+        "knock-it-off",
+        "sofa-so-good"
       ],
       "games": [
         "find-dermot-2",
@@ -158,7 +168,9 @@
         "squeaky-peek",
         "mazejogger",
         "meet-me-halfway",
-        "belly-curling"
+        "belly-curling",
+        "knock-it-off",
+        "sofa-so-good"
       ]
     },
     {
@@ -182,7 +194,9 @@
         "memory-heist",
         "password-vault",
         "morning-brook",
-        "loppisladan"
+        "loppisladan",
+        "sofa-so-good",
+        "going-up"
       ]
     },
     {
@@ -1563,17 +1577,81 @@
       "comments": [],
       "addedAt": "2026-12-23T21:20:00.000Z",
       "addedBy": "Claude"
+    },
+    {
+      "id": "knock-it-off",
+      "title": "Knock It Off!",
+      "url": "https://kallejandersson.github.io/knockitoff/",
+      "releaseDate": "2026-12-24",
+      "description": "Two-player duel (prototype): two cats at one table, and everything has to go over the other cat's edge. Your paw follows your finger. Mugs, yarn, a live goldfish, cookie jars that break in three, tuna for a giant paw and a scary cucumber. Two players on one phone or computer, or 10 cats to beat alone. World leaderboard.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Party"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T00:30:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "sofa-so-good",
+      "title": "Sofa So Good",
+      "url": "https://kallejandersson.github.io/sofasogood/",
+      "releaseDate": "2026-12-24",
+      "description": "Two-player duel (prototype): the floor is lava. Hop to a cushion next to you, then push one into the lava. Whoever has nowhere to hop loses. Armchairs hold twice, trampolines jump over the gaps. Two players on one phone, against a friend far away by link, or 12 rooms alone from Teddy to Hot Lava Lou. World leaderboard.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Strategy",
+        "Party"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T00:30:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "going-up",
+      "title": "Going Up?",
+      "url": "https://kallejandersson.github.io/goingup/",
+      "releaseDate": "2026-12-24",
+      "description": "Solitaire with a lift (prototype): the lift goes one floor at a time, so take a card one higher or one lower. Keep going the same way for an express ride, five in a row gives a key to any floor. 13 animal guests, suitcases that need two rides, 20 floors, every deal can be won. World leaderboard.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T00:30:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "royal-flush",
+      "title": "Royal Flush",
+      "url": "https://kallejandersson.github.io/royalflush/",
+      "releaseDate": "2026-12-24",
+      "description": "Poker card game (prototype): the king sits on his throne and the bathroom is flooding. Draw a line through neighbouring cards to make a poker hand and flush it down. Good hands take water out, every flush lets more in. Plungers are wild, rubber ducks are in the way. World leaderboard.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Stupid"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T00:30:00.000Z",
+      "addedBy": "Claude"
     }
   ],
   "suggested": {
-    "2026-12-23": [
-      "biostack",
-      "pleat-and-steam",
-      "fleece-to-fortune",
-      "pop-post",
-      "who-flops-first",
-      "odd-machine"
-    ],
     "2026-12-24": [
       "before-the-tide",
       "grandmas-quilt",
@@ -1589,6 +1667,14 @@
       "thimble-croft",
       "tiny-truss-co",
       "rewild"
+    ],
+    "2026-12-26": [
+      "before-the-tide",
+      "spice-shelf",
+      "sixty-four-golden-discs",
+      "cafe-regulars",
+      "little-big-bang",
+      "burrow"
     ]
   }
 }
