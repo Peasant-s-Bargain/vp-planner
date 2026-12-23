@@ -4,21 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VB Arcade</title>
-  <!-- The public vp-planner address sends everyone to the planner on the site where the games are,
-       because only that page can read the player's name. The sync workflow publishes this file as
-       vp-planner's index.html, beta.html and trends.html. The page, anything after ? and the
-       #section come along. -->
-  <script>
-    (function () {
-      var page = (/\/(beta|trends)\.html$/.exec(location.pathname) || [''])[0].slice(1);
-      location.replace('https://kallejandersson.github.io/planner/' + page + location.search + location.hash);
-    })();
-  </script>
-  <noscript><meta http-equiv="refresh" content="0; url=https://kallejandersson.github.io/planner/"></noscript>
-  <link rel="canonical" href="https://kallejandersson.github.io/planner/">
+  <link rel="stylesheet" href="css/planner.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="css/retro.css">
+  <!-- VB icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="icons/vb-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/vb-192.png">
   <link rel="apple-touch-icon" href="icons/vb-180.png">
-  <!-- Link previews in chats read these without following the forward -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#ff53a6">
+  <meta name="apple-mobile-web-app-title" content="VB Arcade">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="VB Arcade">
   <meta property="og:title" content="VB Arcade">
@@ -28,8 +25,147 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <!-- /VB icons -->
 </head>
-<body style="font: 18px/1.5 system-ui, sans-serif; text-align: center; padding: 20vh 16px 0; background: #dff3ff; color: #2a2470">
-  <p>VB Arcade has moved. <a href="https://kallejandersson.github.io/planner/">Open VB Arcade</a></p>
+<body>
+  <header class="topbar">
+    <h1>VB Arcade</h1>
+    <div class="topbar-actions" id="guest-actions" hidden>
+      <span class="muted small">Browsing as a guest</span>
+      <button type="button" class="btn" id="btn-to-signin">Sign in</button>
+    </div>
+    <div class="topbar-actions" id="topbar-actions" hidden>
+      <button type="button" class="btn primary" id="btn-add">+ Add game</button>
+      <button type="button" class="btn" id="btn-categories">Categories</button>
+      <a class="btn" id="btn-trends" href="trends.html" title="Market trends, player personas and game mechanics (members only)">📈 Trends</a>
+      <a class="btn" id="btn-beta" href="beta.html" title="Google Play beta test: games, questionnaire, what to measure (members only)">🧪 Beta test</a>
+      <button type="button" class="btn" id="btn-refresh" title="Load the latest from GitHub">Refresh</button>
+      <span class="who" id="who"></span>
+      <button type="button" class="btn ghost" id="btn-signout">Sign out</button>
+    </div>
+  </header>
+
+  <!-- Sign-in -->
+  <main id="signin" class="signin" hidden>
+    <section class="card signin-card">
+      <h2>Sign in with a GitHub token</h2>
+      <p>The planner saves everything to <code id="signin-target"></code> on GitHub. Anyone who can push to that repository can rate, sort and comment here. Your token stays in this browser only and is sent to nobody but GitHub.</p>
+      <ol class="steps">
+        <li>Accept your invite to the <a href="https://github.com/Peasant-s-Bargain" target="_blank" rel="noopener">Peasant's Bargain</a> organization on GitHub (check your email or <a href="https://github.com/orgs/Peasant-s-Bargain/invitation" target="_blank" rel="noopener">open the invite</a>).</li>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub, new fine-grained token</a>. Give it a name such as <i>VB Arcade</i> and pick an expiry.</li>
+        <li>Under <b>Resource owner</b> pick <b>Peasant-s-Bargain</b>. Under <b>Repository access</b> pick <i>Only select repositories</i> and choose <b>vp</b>.</li>
+        <li>Under <b>Permissions</b>, Repository permissions, set <b>Contents</b> to <i>Read and write</i>. Leave everything else as it is and press <i>Generate token</i>.</li>
+        <li>Copy the token (it starts with <code>github_pat_</code>) and paste it below.</li>
+      </ol>
+      <p class="muted small">The token can only touch the vp repository, nothing else on your account.</p>
+      <form id="signin-form" class="stack">
+        <label>Token
+          <input type="password" id="token" autocomplete="off" spellcheck="false" placeholder="github_pat_..." required>
+        </label>
+        <details>
+          <summary>Advanced: which file to use</summary>
+          <div class="grid2">
+            <label>Owner <input id="cfg-owner"></label>
+            <label>Repository <input id="cfg-repo"></label>
+            <label>File path <input id="cfg-path"></label>
+            <label>Branch <input id="cfg-branch" placeholder="default branch"></label>
+          </div>
+        </details>
+        <button class="btn primary" type="submit">Sign in</button>
+        <p class="error" id="signin-error" hidden></p>
+      </form>
+      <p class="guest-link" id="guest-link" hidden>Just want to play? <button type="button" class="btn" id="btn-guest">Browse the games as a guest</button></p>
+    </section>
+  </main>
+
+  <!-- Planner. "loading" shows only the Hall of Fame and the loading line until the games are in. -->
+  <main id="planner" class="loading">
+    <!-- "You are playing as ...", filled by renderPlayingAs() in js/app.js once a game has been played -->
+    <div class="playing-as" id="playing-as" hidden></div>
+    <!-- Drawn here so it shows at once; renderHall() in js/app.js draws the same while the ranking loads -->
+    <section class="hall" id="hall" aria-label="Players' world ranking">
+      <div class="hall-head"><h2>🏆 Hall of Fame</h2></div>
+      <div class="hall-wait" role="status"><span class="spinner" aria-hidden="true"></span> Loading the ranking…</div>
+    </section>
+    <div id="booting" class="booting" role="status"><p>Loading the games…</p></div>
+    <section class="toolbar">
+      <input type="search" id="f-text" placeholder="Search games">
+      <select id="f-category" aria-label="Category"></select>
+      <select id="f-priority" aria-label="Priority" class="member-only"></select>
+      <select id="f-status" aria-label="Status"></select>
+      <select id="f-mobile" aria-label="Phone">
+        <option value="">Phone and computer</option>
+        <option value="yes">📱 Mobile friendly</option>
+        <option value="no">🖥️ Desktop only</option>
+      </select>
+      <select id="f-sort" aria-label="Sort" class="member-only">
+        <option value="rank">Ranking (rating + most played)</option>
+        <option value="priority">Priority</option>
+        <option value="rating">Best rated first</option>
+        <option value="title">A to Z</option>
+        <option value="comments">Most comments</option>
+        <option value="open">Most comments not implemented</option>
+        <option value="released">Newest release first</option>
+        <option value="newest">Recently added</option>
+      </select>
+      <label class="check member-only"><input type="checkbox" id="f-unrated"> Only games I haven't rated</label>
+      <label class="check member-only open-filter"><input type="checkbox" id="f-open"> 🟠 Only games with comments not implemented</label>
+    </section>
+    <p class="notice" id="notice" hidden></p>
+    <section class="grid" id="grid"></section>
+    <p class="muted empty" id="empty" hidden>No games match.</p>
+    <section id="removed" class="removed" hidden></section>
+  </main>
+
+  <!-- Game details -->
+  <dialog id="dlg-game" class="dlg wide">
+    <div id="game-body"></div>
+  </dialog>
+
+  <!-- Add game -->
+  <dialog id="dlg-add" class="dlg">
+    <form id="add-form" class="stack" method="dialog">
+      <h2>Add a game</h2>
+      <label>Title <input name="title" required maxlength="120"></label>
+      <label>Link to play <input name="url" type="url" placeholder="https://"></label>
+      <label>Description <textarea name="description" rows="3" maxlength="2000"></textarea></label>
+      <label>Release date <input name="releaseDate" type="date"></label>
+      <div class="grid2">
+        <label>Priority <select name="priority" id="add-priority"></select></label>
+        <label>Status <select name="status" id="add-status"></select></label>
+      </div>
+      <label>On a phone
+        <select name="mobile" id="add-mobile">
+          <option value="">Not checked</option>
+          <option value="yes">📱 Mobile friendly</option>
+          <option value="no">🖥️ Desktop only</option>
+        </select>
+      </label>
+      <fieldset><legend>Categories</legend><div class="chips" id="add-cats"></div></fieldset>
+      <div class="row end">
+        <button class="btn ghost" type="button" data-close>Cancel</button>
+        <button class="btn primary" type="submit" value="ok">Add</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Categories -->
+  <dialog id="dlg-cats" class="dlg">
+    <div class="stack">
+      <h2>Categories</h2>
+      <ul class="cat-list" id="cat-list"></ul>
+      <form id="cat-add" class="row">
+        <input id="cat-new" placeholder="New category" maxlength="40" required>
+        <button class="btn primary" type="submit">Add</button>
+      </form>
+      <div class="row end"><button class="btn ghost" type="button" data-close>Done</button></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
