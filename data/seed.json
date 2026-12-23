@@ -28,16 +28,16 @@
     "mazejogger",
     "find-dermot",
     "squeaky-peek-party",
-    "udda-ut",
-    "catch-jack",
-    "find-dermot-2",
     "grandmas-quilt",
+    "catch-jack",
+    "udda-ut",
+    "find-dermot-2",
     "sock-line",
     "yeet-the-teeth",
-    "the-river-turtle",
     "cotton-candy-toss",
-    "trickle-and-bloom",
+    "the-river-turtle",
     "ferry-tales",
+    "trickle-and-bloom",
     "flapjack-weather",
     "tiny-truss-co",
     "the-peasants-bargain",
@@ -88,6 +88,113 @@
     "many-tomorrows",
     "odd-machine",
     "meet-me-halfway"
+  ],
+  "shelves": [
+    {
+      "id": "start",
+      "label": "Start here",
+      "icon": "👋",
+      "games": [
+        "mazejogger",
+        "cotton-candy-toss",
+        "sock-line",
+        "find-dermot",
+        "two-scoops-please",
+        "who-flops-first"
+      ]
+    },
+    {
+      "id": "quick",
+      "label": "2 minutes",
+      "icon": "⏱️",
+      "games": [
+        "cotton-candy-toss",
+        "sock-line",
+        "find-dermot",
+        "two-scoops-please",
+        "who-flops-first",
+        "yeet-the-teeth",
+        "sneeze-rocket",
+        "pop-post",
+        "flapjack-weather",
+        "jam-jar-jumble",
+        "drawbridge-rush",
+        "hedgelight",
+        "picnic-pack",
+        "spice-shelf",
+        "stepping-stones",
+        "memory-heist",
+        "morning-brook"
+      ]
+    },
+    {
+      "id": "party",
+      "label": "Party",
+      "icon": "🎉",
+      "games": [
+        "find-dermot-2",
+        "squeaky-peek-party",
+        "udda-ut",
+        "night-bus",
+        "cafe-regulars",
+        "squeaky-peek",
+        "mazejogger",
+        "meet-me-halfway"
+      ]
+    },
+    {
+      "id": "brain",
+      "label": "Brain",
+      "icon": "🧠",
+      "games": [
+        "mazejogger",
+        "the-river-turtle",
+        "odd-machine",
+        "market-scales",
+        "stepping-stones",
+        "night-bus",
+        "cafe-regulars",
+        "grandmas-quilt",
+        "sock-line",
+        "the-queens-garden",
+        "the-lamplighter-of-konigsberg",
+        "labyrinth-of-daedalus",
+        "ferry-tales",
+        "memory-heist",
+        "password-vault",
+        "morning-brook",
+        "loppisladan"
+      ]
+    },
+    {
+      "id": "kids",
+      "label": "Kids",
+      "icon": "🧒",
+      "games": [
+        "catch-jack",
+        "bokstavsmasken",
+        "tiokompisarna",
+        "find-dermot",
+        "sock-line",
+        "two-scoops-please",
+        "cotton-candy-toss",
+        "squeaky-peek"
+      ]
+    },
+    {
+      "id": "swedish",
+      "label": "På svenska",
+      "icon": "🇸🇪",
+      "hidden": true,
+      "games": [
+        "bokstavsmasken",
+        "tiokompisarna",
+        "catch-jack",
+        "loppisladan",
+        "fossiljakt",
+        "udda-ut"
+      ]
+    }
   ],
   "games": [
     {
