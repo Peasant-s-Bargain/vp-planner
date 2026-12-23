@@ -88,6 +88,9 @@
     "loppisladan",
     "many-tomorrows",
     "odd-machine",
+    "backseat-grandma",
+    "soup-delivery-gp",
+    "draw-the-line",
     "meet-me-halfway"
   ],
   "shelves": [
@@ -125,7 +128,10 @@
         "morning-brook",
         "the-river-turtle",
         "one-plank-short",
-        "hedgelight"
+        "hedgelight",
+        "backseat-grandma",
+        "soup-delivery-gp",
+        "draw-the-line"
       ]
     },
     {
@@ -149,7 +155,10 @@
         "spice-shelf",
         "stepping-stones",
         "memory-heist",
-        "morning-brook"
+        "morning-brook",
+        "backseat-grandma",
+        "soup-delivery-gp",
+        "draw-the-line"
       ]
     },
     {
@@ -1373,6 +1382,58 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-22T23:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "backseat-grandma",
+      "title": "Backseat Grandma",
+      "url": "https://kallejandersson.github.io/backseatgrandma/",
+      "releaseDate": "2026-12-23",
+      "description": "One-thumb racing game (prototype). Every lap you drive comes back at you as a ghost car, so by lap 8 you are dodging seven of your own old laps. Grandma sits in the back and shouts left or right before every gate, but one of the things she fiddles with (tea, wool, cat or sweet) makes her mix them up. Work out which, and how many laps do you survive?",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-23T20:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "soup-delivery-gp",
+      "title": "Soup Delivery GP",
+      "url": "https://kallejandersson.github.io/soupdelivery/",
+      "releaseDate": "2026-12-23",
+      "description": "One-thumb racing game (prototype). Race across the countryside with a full pot of soup on the roof: hold to drive, slide to steer, lift to brake. Sharp bends, hard braking, potholes and hens make it slosh over the edge, and you need at least half a pot left. 12 deliveries, 3 stars each.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-23T20:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "draw-the-line",
+      "title": "Draw the Line",
+      "url": "https://kallejandersson.github.io/drawtheline/",
+      "releaseDate": "2026-12-23",
+      "description": "Racing game (prototype) where you draw first and drive after. Draw your racing line with a finger before the time runs out, then the car drives exactly what you drew and you only hold the brake. Sheep, oil, rocks, boosts and roads you have to remember. 15 tracks, 3 stars each.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Puzzle"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-23T20:00:00.000Z",
       "addedBy": "Claude"
     }
   ]
