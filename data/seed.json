@@ -61,6 +61,7 @@
     "two-scoops-please",
     "thimble-croft",
     "ice-road",
+    "stepping-stones",
     "plank-by-plank",
     "fleece-to-fortune",
     "gridkeeper",
@@ -68,7 +69,6 @@
     "cafe-regulars",
     "bokstavsmasken",
     "pop-post",
-    "stepping-stones",
     "fossiljakt",
     "rewild",
     "pleat-and-steam",
@@ -258,7 +258,8 @@
       "priority": "",
       "mobile": "yes",
       "categories": [
-        "Idle / incremental"
+        "Idle / incremental",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -590,7 +591,8 @@
       "mobile": "yes",
       "categories": [
         "Idle / incremental",
-        "Cozy"
+        "Cozy",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -844,7 +846,8 @@
       "mobile": "yes",
       "categories": [
         "Puzzle",
-        "Idle / incremental"
+        "Idle / incremental",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
