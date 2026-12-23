@@ -145,6 +145,10 @@
       "id": "party",
       "label": "Party",
       "icon": "🎉",
+      "solo": [
+        "find-dermot",
+        "squeaky-peek"
+      ],
       "games": [
         "find-dermot-2",
         "squeaky-peek-party",
@@ -1576,7 +1580,7 @@
       "flapjack-weather",
       "stepping-stones",
       "sock-line",
-      "draw-the-line"
+      "squeaky-peek"
     ],
     "2026-12-25": [
       "the-river-turtle",
