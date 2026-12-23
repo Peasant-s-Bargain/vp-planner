@@ -9,7 +9,8 @@
     "Skill / action",
     "Cozy",
     "Strategy",
-    "Stupid"
+    "Stupid",
+    "Best on desktop"
   ],
   "statuses": [
     "Idea",
@@ -92,15 +93,39 @@
   "shelves": [
     {
       "id": "start",
-      "label": "Start here",
-      "icon": "👋",
+      "label": "Today's suggestions",
+      "icon": "⭐",
       "games": [
+        "night-bus",
         "mazejogger",
         "cotton-candy-toss",
         "sock-line",
         "find-dermot",
         "two-scoops-please",
         "who-flops-first"
+      ],
+      "since": "2026-12-23",
+      "next": [
+        "pop-post",
+        "jam-jar-jumble",
+        "squeaky-peek",
+        "yeet-the-teeth",
+        "picnic-pack",
+        "market-scales",
+        "flapjack-weather",
+        "grandmas-quilt",
+        "stepping-stones",
+        "spice-shelf",
+        "sneeze-rocket",
+        "trickle-and-bloom",
+        "cafe-regulars",
+        "ferry-tales",
+        "odd-machine",
+        "drawbridge-rush",
+        "morning-brook",
+        "the-river-turtle",
+        "one-plank-short",
+        "hedgelight"
       ]
     },
     {
@@ -167,6 +192,12 @@
       ]
     },
     {
+      "id": "desktop",
+      "label": "Best on desktop",
+      "icon": "🖥️",
+      "category": "Best on desktop"
+    },
+    {
       "id": "kids",
       "label": "Kids",
       "icon": "🧒",
@@ -179,7 +210,8 @@
         "two-scoops-please",
         "cotton-candy-toss",
         "squeaky-peek"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "swedish",
@@ -208,7 +240,8 @@
       "mobile": "yes",
       "categories": [
         "Strategy",
-        "Simulation"
+        "Simulation",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -243,7 +276,8 @@
       "mobile": "yes",
       "categories": [
         "Simulation",
-        "Strategy"
+        "Strategy",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -278,7 +312,8 @@
       "mobile": "yes",
       "categories": [
         "Puzzle",
-        "Skill / action"
+        "Skill / action",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -333,7 +368,8 @@
       "mobile": "yes",
       "categories": [
         "Idle / incremental",
-        "Simulation"
+        "Simulation",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -369,7 +405,8 @@
       "mobile": "no",
       "categories": [
         "Strategy",
-        "Simulation"
+        "Simulation",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -387,7 +424,8 @@
       "mobile": "yes",
       "categories": [
         "Puzzle",
-        "Skill / action"
+        "Skill / action",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -405,7 +443,8 @@
       "mobile": "yes",
       "categories": [
         "Puzzle",
-        "Simulation"
+        "Simulation",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -423,7 +462,8 @@
       "mobile": "yes",
       "categories": [
         "Puzzle",
-        "Strategy"
+        "Strategy",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -441,7 +481,8 @@
       "mobile": "yes",
       "categories": [
         "Cozy",
-        "Skill / action"
+        "Skill / action",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
@@ -512,7 +553,8 @@
       "mobile": "yes",
       "categories": [
         "Cozy",
-        "Simulation"
+        "Simulation",
+        "Best on desktop"
       ],
       "ratings": {},
       "comments": [],
