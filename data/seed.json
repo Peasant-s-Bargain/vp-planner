@@ -92,6 +92,9 @@
     "sofa-so-good",
     "going-up",
     "royal-flush",
+    "boo-and-breakfast",
+    "hands-full",
+    "the-gravy-train",
     "memory-heist",
     "meridian-abandon-ship",
     "lamplight-point",
@@ -100,9 +103,9 @@
     "spice-shelf",
     "many-tomorrows",
     "soup-delivery-gp",
-    "boo-and-breakfast",
-    "hands-full",
-    "the-gravy-train",
+    "grease-and-glory",
+    "loot-and-behold",
+    "out-to-launch",
     "the-sand-reckoner",
     "living-bridge",
     "meet-me-halfway"
@@ -146,7 +149,10 @@
         "burrow",
         "boo-and-breakfast",
         "hands-full",
-        "the-gravy-train"
+        "the-gravy-train",
+        "grease-and-glory",
+        "loot-and-behold",
+        "out-to-launch"
       ]
     },
     {
@@ -185,7 +191,10 @@
         "royal-flush",
         "boo-and-breakfast",
         "hands-full",
-        "the-gravy-train"
+        "the-gravy-train",
+        "grease-and-glory",
+        "loot-and-behold",
+        "out-to-launch"
       ]
     },
     {
@@ -1723,6 +1732,60 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-24T21:12:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "grease-and-glory",
+      "title": "Grease & Glory",
+      "url": "https://kallejandersson.github.io/greaseglory/",
+      "releaseDate": "2026-12-24",
+      "description": "Merge game for car lovers. Swipe the workbench and matching parts slide together into better ones, until the rusty barn find in front of you has everything it needs. Six jobs bring each car from wreck to shining, with a dog keeping watch. Three merges in one swipe give a roll of tape that goes with anything, but mind the rust, the vice and the hens. 30 jobs on five cars, 6 expert jobs on a sixth, badges, a job of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Strategy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T22:30:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "loot-and-behold",
+      "title": "Loot & Behold",
+      "url": "https://kallejandersson.github.io/lootbehold/",
+      "releaseDate": "2026-12-24",
+      "description": "Tile match where every match is a move in a fight. Pick loot from the messy pile, and three alike do what they do: swords strike, shields block, potions heal, ice freezes and bombs go boom. The bubble shows what the monster does next and when, and every monster has something it hates. Slimes, thieves, a chest with teeth and a dragon on its gold. 30 quests in five lands, 6 expert quests, badges, a quest of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Strategy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T22:31:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "out-to-launch",
+      "title": "Out to Launch",
+      "url": "https://kallejandersson.github.io/outtolaunch/",
+      "releaseDate": "2026-12-24",
+      "description": "Hectic kitchen in a burger bar on a space station. Fry the patties and stack every burger from the bottom up before the aliens lose patience. Now and then the gravity fails and open burgers come apart, so close them in time or catch the pieces. Saucers try to beam your burgers up, and one guest changes shape and its mind. Quick servings charge a time warp. 30 shifts with five views, 6 expert shifts, badges, a shift of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Strategy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T22:32:00.000Z",
       "addedBy": "Claude"
     }
   ],
