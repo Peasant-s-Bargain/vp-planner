@@ -106,6 +106,9 @@
     "grease-and-glory",
     "loot-and-behold",
     "out-to-launch",
+    "nothing-but-nest",
+    "gnome-advantage",
+    "air-moose",
     "the-sand-reckoner",
     "living-bridge",
     "meet-me-halfway"
@@ -152,7 +155,10 @@
         "the-gravy-train",
         "grease-and-glory",
         "loot-and-behold",
-        "out-to-launch"
+        "out-to-launch",
+        "nothing-but-nest",
+        "gnome-advantage",
+        "air-moose"
       ]
     },
     {
@@ -194,7 +200,10 @@
         "the-gravy-train",
         "grease-and-glory",
         "loot-and-behold",
-        "out-to-launch"
+        "out-to-launch",
+        "nothing-but-nest",
+        "gnome-advantage",
+        "air-moose"
       ]
     },
     {
@@ -1786,6 +1795,60 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-24T22:32:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "nothing-but-nest",
+      "title": "Nothing But Nest",
+      "url": "https://kallejandersson.github.io/nothingbutnest/",
+      "releaseDate": "2026-12-24",
+      "description": "Basketball where the ball is a chick and the basket is its nest. Pull back anywhere, let go, and tap once in the air for a flap. A miss costs a heart, a clean one that never touches the edge wins it back. Bouncy apples, wind, swinging nests and a gliding owl. 30 trees, 6 expert trees, badges, a tree of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T22:48:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "gnome-advantage",
+      "title": "Gnome Advantage",
+      "url": "https://kallejandersson.github.io/gnomeadvantage/",
+      "releaseDate": "2026-12-24",
+      "description": "Free kicks in the garden, past a wall of gnomes and a dog in goal. Draw the way from the ball to the goal and the ball follows it, curl and all. The dog runs the way the ball starts out and remembers where you shot last, so fool him. Tall hats, jumping and marching gnomes, a helpful puppy and a cowbell that wins back a heart. 30 matches, 6 expert matches, badges, a match of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Stupid"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T22:48:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "air-moose",
+      "title": "Air Moose",
+      "url": "https://kallejandersson.github.io/airmoose/",
+      "releaseDate": "2026-12-24",
+      "description": "A moose on skis is the airline. Hold to dive down the hills, let go to fly, and pick up birds that ride along on the antlers. Soft landings give a push, hard ones shake off a passenger. Snowmen, hot springs, grumpy clouds and northern lights. One finger is all it takes. 30 flights, 6 expert flights, badges, a flight of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Stupid"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T22:48:00.000Z",
       "addedBy": "Claude"
     }
   ],
