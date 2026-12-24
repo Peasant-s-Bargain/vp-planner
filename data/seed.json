@@ -100,6 +100,9 @@
     "spice-shelf",
     "many-tomorrows",
     "soup-delivery-gp",
+    "boo-and-breakfast",
+    "hands-full",
+    "the-gravy-train",
     "the-sand-reckoner",
     "living-bridge",
     "meet-me-halfway"
@@ -140,7 +143,10 @@
         "sorted-recycling-sorter",
         "memory-heist",
         "lamplight-point",
-        "burrow"
+        "burrow",
+        "boo-and-breakfast",
+        "hands-full",
+        "the-gravy-train"
       ]
     },
     {
@@ -176,7 +182,10 @@
         "knock-it-off",
         "sofa-so-good",
         "going-up",
-        "royal-flush"
+        "royal-flush",
+        "boo-and-breakfast",
+        "hands-full",
+        "the-gravy-train"
       ]
     },
     {
@@ -225,7 +234,8 @@
         "password-vault",
         "loppisladan",
         "sofa-so-good",
-        "going-up"
+        "going-up",
+        "hands-full"
       ]
     },
     {
@@ -1659,6 +1669,60 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-24T00:30:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "boo-and-breakfast",
+      "title": "Boo & Breakfast",
+      "url": "https://kallejandersson.github.io/boobreakfast/",
+      "releaseDate": "2026-12-24",
+      "description": "Merge game with a goal: friendly ghosts check in to a run-down bed and breakfast, and every night you serve brings it back to life room by room. Merge two alike to make what the guests want before the moons run out. Land it next to its twin and the domino merges on by itself and gives a moon back. 30 nights, 6 expert nights, badges, a daily night and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T21:10:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "hands-full",
+      "title": "Hands Full",
+      "url": "https://kallejandersson.github.io/handsfull/",
+      "releaseDate": "2026-12-24",
+      "description": "Tile match with an octopus: her seven arms are the tray. Pick things from the messy pile on the sea floor, and three alike go into the chest. Clams open and close, a crab moves things about, some things are tied together, an arm falls asleep and it gets dark in the deep. 30 levels, 6 expert levels, badges, a daily pile and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T21:11:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "the-gravy-train",
+      "title": "The Gravy Train",
+      "url": "https://kallejandersson.github.io/gravytrain/",
+      "releaseDate": "2026-12-24",
+      "description": "Hectic kitchen on a moving train. Cook, plate up and serve before the passengers lose patience. The track shows what is coming: stations bring a crowd, curves slide every plate one step so the last one falls off, tunnels hide the orders, and a cow on the line gives you a breather. Quick servings fill the gravy boat, and pouring it cheers everyone up. 30 trips through five landscapes, 6 expert trips, badges, a train of the day and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Strategy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-24T21:12:00.000Z",
       "addedBy": "Claude"
     }
   ],
