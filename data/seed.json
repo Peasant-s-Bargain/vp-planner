@@ -112,6 +112,38 @@
       "games": []
     },
     {
+      "id": "daily",
+      "label": "Today's challenges",
+      "icon": "📅",
+      "hidden": true,
+      "games": [
+        "picnic-pack",
+        "spice-shelf",
+        "trickle-and-bloom",
+        "loppisladan",
+        "pebble-lane",
+        "hedgelight",
+        "labyrinth-of-daedalus",
+        "ferry-tales",
+        "the-river-turtle",
+        "drawbridge-rush",
+        "living-bridge",
+        "meet-me-halfway",
+        "one-plank-short",
+        "ice-road",
+        "squeaky-peek",
+        "pleat-and-steam",
+        "two-scoops-please",
+        "flapjack-weather",
+        "cotton-candy-toss",
+        "pop-post",
+        "sorted-recycling-sorter",
+        "memory-heist",
+        "lamplight-point",
+        "burrow"
+      ]
+    },
+    {
       "id": "quick",
       "label": "2 minutes",
       "icon": "⏱️",
