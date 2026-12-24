@@ -51,6 +51,7 @@
     "alembic-works-2",
     "market-scales",
     "drawbridge-rush",
+    "sorted-recycling-sorter",
     "stepping-stones",
     "biostack",
     "fleece-to-fortune",
@@ -62,7 +63,6 @@
     "sixty-four-golden-discs",
     "sneeze-rocket",
     "jam-jar-jumble",
-    "sorted-recycling-sorter",
     "the-queens-garden",
     "two-scoops-please",
     "pop-post",
@@ -1736,12 +1736,12 @@
       "squeaky-peek"
     ],
     "2026-12-25": [
-      "the-river-turtle",
-      "ice-road",
       "ferry-tales",
       "thimble-croft",
       "tiny-truss-co",
-      "rewild"
+      "rewild",
+      "sixty-four-golden-discs",
+      "pop-post"
     ],
     "2026-12-26": [
       "before-the-tide",
@@ -1749,7 +1749,7 @@
       "sixty-four-golden-discs",
       "cafe-regulars",
       "the-peasants-bargain",
-      "burrow"
+      "who-flops-first"
     ]
   }
 }
