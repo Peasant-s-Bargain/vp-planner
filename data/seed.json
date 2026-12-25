@@ -53,7 +53,6 @@
     "market-scales",
     "drawbridge-rush",
     "stepping-stones",
-    "biostack",
     "fleece-to-fortune",
     "pleat-and-steam",
     "pebble-lane",
@@ -69,15 +68,12 @@
     "thimble-croft",
     "ice-road",
     "putt-it-there",
-    "plank-by-plank",
-    "gridkeeper",
     "burrow",
     "odd-machine",
     "cafe-regulars",
     "bokstavsmasken",
     "draw-the-line",
     "who-flops-first",
-    "alembic-works",
     "fossiljakt",
     "rewild",
     "loppisladan",
@@ -98,13 +94,8 @@
     "grease-and-glory",
     "loot-and-behold",
     "nothing-but-nest",
-    "memory-heist",
-    "meridian-abandon-ship",
-    "lamplight-point",
-    "password-vault",
     "picnic-pack",
     "spice-shelf",
-    "many-tomorrows",
     "soup-delivery-gp",
     "out-to-launch",
     "gnome-advantage",
@@ -114,10 +105,7 @@
     "cat-tower",
     "shore-thing",
     "bubble-and-squeak",
-    "paradice",
-    "the-sand-reckoner",
-    "living-bridge",
-    "meet-me-halfway"
+    "paradice"
   ],
   "shelves": [
     {
@@ -142,8 +130,6 @@
         "ferry-tales",
         "the-river-turtle",
         "drawbridge-rush",
-        "living-bridge",
-        "meet-me-halfway",
         "one-plank-short",
         "ice-road",
         "squeaky-peek",
@@ -153,8 +139,6 @@
         "cotton-candy-toss",
         "pop-post",
         "sorted-recycling-sorter",
-        "memory-heist",
-        "lamplight-point",
         "burrow",
         "boo-and-breakfast",
         "hands-full",
@@ -193,7 +177,6 @@
         "picnic-pack",
         "spice-shelf",
         "stepping-stones",
-        "memory-heist",
         "dust-bunny",
         "fish-in-a-fish",
         "backseat-grandma",
@@ -243,7 +226,6 @@
         "cafe-regulars",
         "squeaky-peek",
         "mazejogger",
-        "meet-me-halfway",
         "belly-curling",
         "knock-it-off",
         "sofa-so-good",
@@ -268,8 +250,6 @@
         "the-lamplighter-of-konigsberg",
         "labyrinth-of-daedalus",
         "ferry-tales",
-        "memory-heist",
-        "password-vault",
         "loppisladan",
         "sofa-so-good",
         "going-up",
@@ -316,25 +296,6 @@
   ],
   "games": [
     {
-      "id": "plank-by-plank",
-      "title": "Plank by Plank",
-      "url": "https://kallejandersson.github.io/theseus/",
-      "releaseDate": "2026-12-15",
-      "description": "Ship of Theseus voyage game: keep your ship sailing by replacing it plank by plank. Is it still the same ship?",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Strategy",
-        "Simulation",
-        "Best on desktop"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T21:00:00Z"
-    },
-    {
       "id": "the-peasants-bargain",
       "title": "The Peasant's Bargain",
       "url": "https://kallejandersson.github.io/rice-chessboard/",
@@ -345,25 +306,6 @@
       "mobile": "yes",
       "categories": [
         "Idle / incremental",
-        "Best on desktop"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T21:00:00Z"
-    },
-    {
-      "id": "biostack",
-      "title": "BIOSTACK",
-      "url": "https://kallejandersson.github.io/body-sim/",
-      "releaseDate": "2026-12-15",
-      "description": "Body-tuning sim: stack habits, food, sleep and supplements to optimise your body without breaking it.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Simulation",
-        "Strategy",
         "Best on desktop"
       ],
       "ratings": {},
@@ -482,44 +424,6 @@
       "addedAt": "2026-12-15T21:00:00Z"
     },
     {
-      "id": "meridian-abandon-ship",
-      "title": "Meridian: Abandon Ship",
-      "url": "https://kallejandersson.github.io/sinkingship/",
-      "releaseDate": "2026-12-15",
-      "description": "A fictional liner is sinking at night: wake the passengers, close watertight doors, run the pumps and lower the lifeboats to save as many people as you can before she goes down.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "no",
-      "categories": [
-        "Strategy",
-        "Simulation",
-        "Best on desktop"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T22:15:00Z"
-    },
-    {
-      "id": "memory-heist",
-      "title": "Memory Heist",
-      "url": "https://kallejandersson.github.io/memoryheist/",
-      "releaseDate": "2026-12-15",
-      "description": "See the vault with the lights on for 3 seconds (guards, timed lasers, sweeping cameras, which pedestal holds the real loot), then sneak through it in the dark from memory. 8 vaults.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Skill / action",
-        "Best on desktop"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T22:00:00Z"
-    },
-    {
       "id": "tiny-truss-co",
       "title": "Tiny Truss Co.",
       "url": "https://kallejandersson.github.io/antbridge/",
@@ -531,44 +435,6 @@
       "categories": [
         "Puzzle",
         "Simulation",
-        "Best on desktop"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T22:30:00Z"
-    },
-    {
-      "id": "gridkeeper",
-      "title": "Gridkeeper",
-      "url": "https://kallejandersson.github.io/gridbalancer/",
-      "releaseDate": "2026-12-15",
-      "description": "Power grid balancing puzzle: place solar, wind and batteries against a weather and demand forecast so the town never blacks out and the power line never overloads. 10 levels, stars for building cheap.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Strategy",
-        "Best on desktop"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T22:15:00Z"
-    },
-    {
-      "id": "lamplight-point",
-      "title": "Lamplight Point",
-      "url": "https://kallejandersson.github.io/lighthouse/",
-      "releaseDate": "2026-12-15",
-      "description": "Cozy but tense lighthouse keeper game: aim the beam through the storm so ships find their bearings and spot the rocks, sound the foghorn, and light up survivors for the lifeboat.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Cozy",
-        "Skill / action",
         "Best on desktop"
       ],
       "ratings": {},
@@ -593,23 +459,6 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-15T22:40:00Z"
-    },
-    {
-      "id": "password-vault",
-      "title": "Password Vault",
-      "url": "https://kallejandersson.github.io/passwordvault/",
-      "releaseDate": "2026-12-15",
-      "description": "Password-strength puzzle: crack 6 careless fictional locks (popular passwords, pet + year, keyboard walks, leaked passwords, security questions), then build 4 vaults that beat the guessing bots and type them from memory.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T22:45:00Z"
     },
     {
       "id": "rewild",
@@ -649,24 +498,6 @@
       "addedAt": "2026-12-15T23:00:00Z"
     },
     {
-      "id": "alembic-works",
-      "title": "The Alembic Works",
-      "url": "https://kallejandersson.github.io/alchemist/",
-      "releaseDate": "2026-12-15",
-      "description": "Alchemy puzzle-idle: discover recipes by combining elements in a cauldron (grimoire riddles, wrong guesses cost the ingredients), then hire apprentices to brew known recipes into an idle potion factory. Goal: the Philosopher's Stone.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Idle / incremental"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-15T23:05:00Z"
-    },
-    {
       "id": "sixty-four-golden-discs",
       "title": "Sixty-Four Golden Discs",
       "url": "https://kallejandersson.github.io/hanoi/",
@@ -684,24 +515,6 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-16T07:30:00Z"
-    },
-    {
-      "id": "the-sand-reckoner",
-      "title": "The Sand Reckoner",
-      "url": "https://kallejandersson.github.io/sandreckoner/",
-      "releaseDate": "2026-12-16",
-      "description": "Cozy idle game about Archimedes' real attempt to count the sand of the universe. Scoop and count sand on a lamp-lit beach at Syracuse, fill his ladder of spheres from a poppy seed to the fixed stars (10^63 grains), and name new orders of numbers when counting runs out of words. Helpers, thinkers, Eureka-style discoveries, letters to King Gelon, day and night, soft wave sounds. First run about 40-70 min, then new editions at x3.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Idle / incremental",
-        "Cozy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-16T07:00:00Z"
     },
     {
       "id": "the-queens-garden",
@@ -1067,24 +880,6 @@
       "addedAt": "2026-12-17T08:30:00Z"
     },
     {
-      "id": "many-tomorrows",
-      "title": "Many Tomorrows",
-      "url": "https://kallejandersson.github.io/tomorrows/",
-      "releaseDate": "2026-12-17",
-      "description": "Totally made-up scenario game about superintelligence and human survival. Make 7 picture-card choices in 2027 (how fast to build SI, who controls it, jobs, planet, body upgrades, space homes, meaning) and see how 300 possible worlds turn out by 2100: odds of thriving, collapse or extinction plus 13 world parameters (population, median age, biohacking, purpose, work, poverty, religion, wildlife, weather, universities, utilities, borders, life in space). Run up to three parallel timelines and compare them. Starts with an empty shelter you pick and furnish; postcards and badges unlock things for it. Daily world with streak and grace day, shareable result.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Simulation",
-        "Strategy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-17T11:30:00Z"
-    },
-    {
       "id": "burrow",
       "title": "Burrow",
       "url": "https://kallejandersson.github.io/burrow/",
@@ -1168,43 +963,6 @@
       "mobile": "yes",
       "categories": [
         "Skill / action",
-        "Puzzle"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-18T07:30:00Z"
-    },
-    {
-      "id": "living-bridge",
-      "title": "Living Bridge",
-      "url": "https://kallejandersson.github.io/livingbridge/",
-      "releaseDate": "2026-12-18",
-      "description": "Bridge-building where time is the building material. Grow a bridge from roots and vines over in-game days: each tap of the sun grows every bud one step, and a vine gets one ring thicker every two days, so the older the bridge, the stronger. Steer buds round rocks, snip hungry wild shoots that steal the sun, drink dew drops to thicken everything grown so far, then ring the bell so the traveller (ladybird to bear, 1-3 rings needed) can cross before they arrive. Stars for crossing, an extra ring to spare and ringing early. 15 ravines, seeded daily ravine with streak and grace day, 10 badges, share result, friend leaderboard, picture guided start, and an Elder Bridge that grows a ring for every real day you play and unlocks blossoms, lanterns, fireflies and a nest. Phone first.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Cozy",
-        "Strategy"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-18T07:30:00Z"
-    },
-    {
-      "id": "meet-me-halfway",
-      "title": "Meet Me Halfway",
-      "url": "https://kallejandersson.github.io/halfway/",
-      "releaseDate": "2026-12-18",
-      "description": "Two-player blind bridge building (bridge idea 7, 'Two-Player Tug'). Each friend builds half a bridge from their own cliff while the other half hides in the fog. When the fog lifts, plank roads at the same height on the middle line shake hands, one step apart they get tugged together, further apart they miss; then the kids (and a goat) try to cross. The only help is one optional shout (high / middle / low) from whoever builds first. Play two on one phone (pass and play), with a friend far away over a share link (they build the other half, then send the result back), or the daily canyon with Bo the beaver who builds one half for you (streak with grace day). 8 canyons, 3 stars each, 9 badges, share result, friend leaderboard. Physics from Tiny Truss Co., portrait phone friendly, no server.",
-      "status": "Playable",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Party",
         "Puzzle"
       ],
       "ratings": {},
