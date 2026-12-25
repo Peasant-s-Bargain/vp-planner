@@ -112,6 +112,9 @@
     "hedgehog-pinball",
     "sloth-in-a-hurry",
     "cat-tower",
+    "shore-thing",
+    "bubble-and-squeak",
+    "paradice",
     "the-sand-reckoner",
     "living-bridge",
     "meet-me-halfway"
@@ -164,7 +167,10 @@
         "air-moose",
         "hedgehog-pinball",
         "sloth-in-a-hurry",
-        "cat-tower"
+        "cat-tower",
+        "shore-thing",
+        "bubble-and-squeak",
+        "paradice"
       ]
     },
     {
@@ -212,7 +218,10 @@
         "air-moose",
         "hedgehog-pinball",
         "sloth-in-a-hurry",
-        "cat-tower"
+        "cat-tower",
+        "shore-thing",
+        "bubble-and-squeak",
+        "paradice"
       ]
     },
     {
@@ -223,7 +232,8 @@
         "find-dermot",
         "squeaky-peek",
         "knock-it-off",
-        "sofa-so-good"
+        "sofa-so-good",
+        "paradice"
       ],
       "games": [
         "find-dermot-2",
@@ -236,7 +246,8 @@
         "meet-me-halfway",
         "belly-curling",
         "knock-it-off",
-        "sofa-so-good"
+        "sofa-so-good",
+        "paradice"
       ]
     },
     {
@@ -262,7 +273,9 @@
         "loppisladan",
         "sofa-so-good",
         "going-up",
-        "hands-full"
+        "hands-full",
+        "shore-thing",
+        "paradice"
       ]
     },
     {
@@ -1913,6 +1926,60 @@
       "comments": [],
       "addedAt": "2026-12-25T09:42:00.000Z",
       "addedBy": "Claude"
+    },
+    {
+      "id": "shore-thing",
+      "title": "Shore Thing",
+      "url": "https://kallejandersson.github.io/shorething/",
+      "releaseDate": "2026-12-25",
+      "description": "Spell words with letters lying on a beach. After every word a wave comes: blue letters are worth three times as much, but use them before the sea takes them, and a tower of your sandcastle with them. Long words build towers up again, pearls double a word, and a crab helps when you are stuck. No highest score, a beach of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T10:10:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "bubble-and-squeak",
+      "title": "Bubble & Squeak",
+      "url": "https://kallejandersson.github.io/bubblesqueak/",
+      "releaseDate": "2026-12-25",
+      "description": "Bubble shooter in the bath with a mouse and its bubble pipe. Every pop makes a splash: the bubbles around it turn to the next colour, and if that makes three alike they pop too. Free the mice inside, earn cheese bubbles that blow big holes, and keep the bubbles off the foam. No highest score, a bath of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Puzzle"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T10:11:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "paradice",
+      "title": "Paradice",
+      "url": "https://kallejandersson.github.io/paradice/",
+      "releaseDate": "2026-12-25",
+      "description": "Roll five dice and build a floating island in ten days. Every plot wants its own kind of roll, and finished neighbours make a plot worth more. A roll that does not fit brings a goat. Play alone, two on one phone, against Billy the goat, or send a friend a link with the same dice. Island of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Strategy",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T10:12:00.000Z",
+      "addedBy": "Claude"
     }
   ],
   "suggested": {
@@ -1936,9 +2003,9 @@
       "before-the-tide",
       "the-gravy-train",
       "sock-line",
-      "knock-it-off",
+      "bubble-and-squeak",
       "the-peasants-bargain",
-      "rewild"
+      "knock-it-off"
     ]
   }
 }
