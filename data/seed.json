@@ -42,7 +42,6 @@
     "grandmas-quilt",
     "squeaky-peek-party",
     "little-big-bang",
-    "catch-jack",
     "udda-ut",
     "find-dermot-2",
     "sock-line",
@@ -54,7 +53,6 @@
     "tiny-truss-co",
     "trickle-and-bloom",
     "flapjack-weather",
-    "tiokompisarna",
     "the-peasants-bargain",
     "ice-road",
     "backseat-grandma",
@@ -69,7 +67,6 @@
     "pebble-lane",
     "alembic-works-2",
     "fleece-to-fortune",
-    "bokstavsmasken",
     "draw-the-line",
     "sixty-four-golden-discs",
     "the-lamplighter-of-konigsberg",
@@ -269,10 +266,11 @@
       "icon": "🎉",
       "solo": [
         "find-dermot",
-        "squeaky-peek",
         "knock-it-off",
         "sofa-so-good",
-        "paradice"
+        "paradice",
+        "find-dermot-2",
+        "udda-ut"
       ],
       "games": [
         "find-dermot-2",
@@ -280,7 +278,6 @@
         "udda-ut",
         "night-bus",
         "cafe-regulars",
-        "squeaky-peek",
         "mazejogger",
         "belly-curling",
         "knock-it-off",
@@ -327,9 +324,6 @@
       "label": "Kids",
       "icon": "🧒",
       "games": [
-        "catch-jack",
-        "bokstavsmasken",
-        "tiokompisarna",
         "find-dermot",
         "sock-line",
         "two-scoops-please",
@@ -344,9 +338,6 @@
       "icon": "🇸🇪",
       "hidden": true,
       "games": [
-        "bokstavsmasken",
-        "tiokompisarna",
-        "catch-jack",
         "fossiljakt",
         "udda-ut"
       ]
@@ -433,7 +424,7 @@
       "title": "Odd Duck Out",
       "url": "https://kallejandersson.github.io/udda-ut/",
       "releaseDate": "2026-12-15",
-      "description": "Odd-one-out party game in Swedish. Kahoot-style party: one screen hosts, everyone votes on their phone. Modes: Flocken (vote with the majority), Domaren (guess the judge), Enstöring (be alone), Enas! (defend your item, then agree), Mix. Plus the original pass-the-phone mode.",
+      "description": "Odd-one-out party game in Swedish. Kahoot-style party: one screen hosts, everyone votes on their phone. Modes: Flocken (vote with the majority), Domaren (guess the judge), Enstöring (be alone), Ledtråden (find the thing a clue is about), Guldägget (find the egg), Mix. Plus the original pass-the-phone mode. Alone: 15 clues with less and less time, with a world leaderboard.",
       "status": "Playable",
       "priority": "",
       "mobile": "yes",
@@ -768,14 +759,13 @@
       "title": "Squeaky Peek",
       "url": "https://kallejandersson.github.io/squeakypeek/",
       "releaseDate": "2026-12-16",
-      "description": "Cozy window-cleaning guessing game made for phones. Swipe a squeegee over a foggy, muddy window to peek at who lives inside, tap the right resident from look-alike neighbours, then guess what they are up to (sneaking cake, a cat on the piano...) for a bonus that grows the less you wiped. Foam, sparkle chimes, streaks to polish and swipe combos; pigeons, rain and a rival cleaner fight back. Eight streets then endless with a bucket shop, three tower climbs with a Penthouse boss, a daily window (one try, streaks, fewest-swipes board) and a party mode where one player cleans on their phone and everyone else guesses on theirs.",
+      "description": "Cozy window-cleaning guessing game made for phones. Swipe a squeegee over a foggy, muddy window to peek at who lives inside, tap the right resident from look-alike neighbours, then guess what they are up to (sneaking cake, a cat on the piano...) for a bonus that grows the less you wiped. Foam, sparkle chimes, streaks to polish and swipe combos; pigeons, rain and a rival cleaner fight back. Eight streets then endless with a bucket shop, three tower climbs with a Penthouse boss and a daily window (one try, streaks, fewest-swipes board).",
       "status": "Playable",
       "priority": "",
       "mobile": "yes",
       "categories": [
         "Puzzle",
         "Cozy",
-        "Party",
         "Search & find"
       ],
       "ratings": {},
@@ -971,10 +961,10 @@
     },
     {
       "id": "find-dermot-2",
-      "title": "Find Dermot 2: Hide & Seek Party",
+      "title": "Find Dermot: Hide & Seek Party",
       "url": "https://kallejandersson.github.io/find-dermot-2/",
       "releaseDate": "2026-12-17",
-      "description": "Party sequel to Find Dermot, played Kahoot-style: one big screen hosts and everyone joins on their phone with a 4-letter room code or QR. Each round one player dresses Dermot up on their phone (hat, hair, face, glasses, clothes, something in his hands), picks one of 8 busy places and taps where he hides. Everyone else hunts for him on their own phone while the big screen shows the wanted poster, the clock and who has found him. Points for finding fast and for hiding well; everyone hides once or twice, podium with Sneakiest hider and Sharpest eyes, share results. Phones connect device to device (WebRTC), no database. 2-8 players.",
+      "description": "Party sequel to Find Dermot, played Kahoot-style: one big screen hosts and everyone joins on their phone with a 4-letter room code or QR. Each round one player dresses Dermot up on their phone (hat, hair, face, glasses, clothes, something in his hands), picks one of 8 busy places and taps where he hides. Everyone else hunts for him on their own phone while the big screen shows the wanted poster, the clock and who has found him. Points for finding fast and for hiding well; everyone hides once or twice, podium with Sneakiest hider and Sharpest eyes, share results. Phones connect device to device (WebRTC), no database. 2-8 players. Alone: the game hides him in all 8 places with more and more lookalikes; the best run goes to the world leaderboard.",
       "status": "Playable",
       "priority": "",
       "mobile": "yes",
@@ -990,7 +980,7 @@
     },
     {
       "id": "squeaky-peek-party",
-      "title": "Squeaky Peek Party",
+      "title": "Photo Peek Party",
       "url": "https://kallejandersson.github.io/peekparty/",
       "releaseDate": "2026-12-17",
       "description": "Personal phone party game built on Squeaky Peek, for 2-8 friends on their own phones (one phone hosts and plays). Everyone adds 1-3 photos from their own photo library and writes a question about each, like where or when it was taken or what was going on, plus the answer. Turns go round: the others wipe a dirty window on their phone to peek at the photo and type an answer; the less they wiped before a right answer, the more points. The owner marks answers right, close or wrong. Optional tap answers for kids, a story line at the reveal, podium with Mind reader, Eagle eyes, Best storyteller and So close, share results. Photos go phone to phone over WebRTC, are never uploaded or saved.",
@@ -1118,25 +1108,6 @@
       "addedAt": "2026-12-19T13:00:00Z"
     },
     {
-      "id": "catch-jack",
-      "title": "Fånga Jack!",
-      "url": "https://kallejandersson.github.io/catchjack/",
-      "releaseDate": "2026-12-21",
-      "description": "Kids' bike chase (ages 7-10, phone, all in Swedish). Ride as Leah on her red bike up a Swedish gravel road and catch big brother Jack before he gets home. Slide a finger to steer; Leah pedals by herself. Grab Swedish candy drawn like the real packs (Plopp, Kexchoklad, Ahlgrens bilar, Pim Pim, Tutti Frutti) for speed bursts. Watch out for squirrels and rabbits running across, rocks and holes (they only slow you). Ring the bell to make Jack wobble. 20 rides: 1-10 from Skogsvägen to Hem till röda huset (lake, mushroom forest, evening sun, first snow, big hills), then 10 harder rides from Tallmon to Julafton hemma. Stars for catching him early; 3 stars is reachable on every ride.",
-      "status": "Prototype",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Skill / action",
-        "Cozy",
-        "Racing"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedAt": "2026-12-21T16:00:00.000Z",
-      "addedBy": "Claude"
-    },
-    {
       "id": "odd-machine",
       "title": "The Odd Machine",
       "url": "https://kallejandersson.github.io/oddmachine/",
@@ -1244,44 +1215,6 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-22T08:00:00.000Z",
-      "addedBy": "Claude"
-    },
-    {
-      "id": "bokstavsmasken",
-      "title": "Bokstavsmasken",
-      "url": "https://kallejandersson.github.io/bokstavsmasken/",
-      "releaseDate": "2026-12-22",
-      "description": "Swedish letter game for kids aged 5-8 (all text and speech in Swedish). Point at things that start with, end with or contain a random letter and watch the letter worm grow. 10 colourful scenes, four difficulty levels, tasks read aloud and shown as pictures. No timer: a wrong tap gives a kind hint and another try.",
-      "status": "Prototype",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Cozy",
-        "Words"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedAt": "2026-12-22T18:00:00.000Z",
-      "addedBy": "Claude"
-    },
-    {
-      "id": "tiokompisarna",
-      "title": "Tiokompisarna",
-      "url": "https://kallejandersson.github.io/tiokompisarna/",
-      "releaseDate": "2026-12-23",
-      "description": "Swedish maths game for kids aged 5-8 (all text in Swedish, no sound). Every number is a little creature looking for the friend that is missing, in a cozy evening village. Houses for 5 to 10 and a random one, with the tiokompisar (9-1, 8-2, 7-3, 6-4, 5-5) as the goal: find the friend, guess how many hide under the blanket, pair everyone up. Three difficulty levels, no timer: a wrong tap gives a kind hint and another try.",
-      "status": "Prototype",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Puzzle",
-        "Cozy",
-        "Maths"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedAt": "2026-12-22T23:00:00.000Z",
       "addedBy": "Claude"
     },
     {
@@ -1925,11 +1858,11 @@
   ],
   "suggested": {
     "2026-12-25": [
-      "ferry-tales",
+      "udda-ut",
       "thimble-croft",
-      "tiny-truss-co",
+      "ferry-tales",
       "rewild",
-      "sixty-four-golden-discs",
+      "tiny-truss-co",
       "pop-post"
     ],
     "2026-12-26": [
