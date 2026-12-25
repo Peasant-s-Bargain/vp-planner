@@ -38,9 +38,10 @@ self.addEventListener('fetch', function (e) {
   var req = e.request, url = req.url.split(/[?#]/)[0];
   if (req.method !== 'GET') return;
   if (url.indexOf(THUMBS) === 0) {
-    // Pictures: the kept one right away, and a fresh one for next time. Asked for with CORS, as others count as huge.
-    var fresh = fetch(url, { mode: 'cors', credentials: 'omit' }).then(function (r) { return r.ok ? save(url, r).then(function () { return r; }) : r; });
-    e.waitUntil(fresh.catch(function () {}));
+    // Pictures: the kept one right away, and a fresh one for next time. A new one shows while it
+    // comes in, not when it is saved. Asked for with CORS, as others count as huge.
+    var fresh = fetch(url, { mode: 'cors', credentials: 'omit' }).then(function (r) { if (r.ok) kept = save(url, r); return r; }), kept;
+    e.waitUntil(fresh.then(function () { return kept; }).catch(function () {}));
     e.respondWith(caches.match(url).then(function (had) { return had || fresh; }));
     return;
   }
