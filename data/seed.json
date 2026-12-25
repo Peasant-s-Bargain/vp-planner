@@ -95,6 +95,9 @@
     "boo-and-breakfast",
     "hands-full",
     "the-gravy-train",
+    "grease-and-glory",
+    "loot-and-behold",
+    "nothing-but-nest",
     "memory-heist",
     "meridian-abandon-ship",
     "lamplight-point",
@@ -103,12 +106,12 @@
     "spice-shelf",
     "many-tomorrows",
     "soup-delivery-gp",
-    "grease-and-glory",
-    "loot-and-behold",
     "out-to-launch",
-    "nothing-but-nest",
     "gnome-advantage",
     "air-moose",
+    "hedgehog-pinball",
+    "sloth-in-a-hurry",
+    "cat-tower",
     "the-sand-reckoner",
     "living-bridge",
     "meet-me-halfway"
@@ -158,7 +161,10 @@
         "out-to-launch",
         "nothing-but-nest",
         "gnome-advantage",
-        "air-moose"
+        "air-moose",
+        "hedgehog-pinball",
+        "sloth-in-a-hurry",
+        "cat-tower"
       ]
     },
     {
@@ -203,7 +209,10 @@
         "out-to-launch",
         "nothing-but-nest",
         "gnome-advantage",
-        "air-moose"
+        "air-moose",
+        "hedgehog-pinball",
+        "sloth-in-a-hurry",
+        "cat-tower"
       ]
     },
     {
@@ -1849,6 +1858,60 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-24T22:48:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "hedgehog-pinball",
+      "title": "Hedgehog Pinball",
+      "url": "https://kallejandersson.github.io/hedgehogpinball/",
+      "releaseDate": "2026-12-25",
+      "description": "Endless highscore pinball in a forest at night. The ball is a rolled-up hedgehog and six animals sleep on the table. Every animal you wake joins in and changes it: the beaver builds a dam, the mole digs a tunnel, the rabbit brings a second hedgehog, the owl catches one that falls. Wake many in a row and the points multiply. No levels and no highest score, a forest of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T09:40:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "sloth-in-a-hurry",
+      "title": "Sloth in a Hurry",
+      "url": "https://kallejandersson.github.io/slothinahurry/",
+      "releaseDate": "2026-12-25",
+      "description": "Endless highscore swinging with one finger. Hold to hang on a vine, let go to fly to the next. Perfect jumps build speed and make every metre worth more, but play it safe and the sloth falls asleep. Skim the river, bounce on hippos, skip vines and stay clear of bees through five jungles. No highest score, a jungle of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Stupid"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T09:41:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "cat-tower",
+      "title": "Cat Tower",
+      "url": "https://kallejandersson.github.io/cattower/",
+      "releaseDate": "2026-12-25",
+      "description": "Endless highscore stacking with one finger. Drop sleepy cats on a tower from the garden up to the stars. The higher it gets, the more each cat is worth, but it sways, and cats have moods: cuddlers steady it, others stretch out or shove. Save your points or risk one more cat. No highest score, cats of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Cozy"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T09:42:00.000Z",
       "addedBy": "Claude"
     }
   ],
