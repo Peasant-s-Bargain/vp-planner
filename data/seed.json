@@ -116,7 +116,11 @@
     "cat-tower",
     "shore-thing",
     "bubble-and-squeak",
-    "paradice"
+    "paradice",
+    "day-for-knight",
+    "ice-to-meet-you",
+    "faux-paws",
+    "doors-and-snores"
   ],
   "shelves": [
     {
@@ -165,7 +169,11 @@
         "cat-tower",
         "shore-thing",
         "bubble-and-squeak",
-        "paradice"
+        "paradice",
+        "day-for-knight",
+        "ice-to-meet-you",
+        "faux-paws",
+        "doors-and-snores"
       ]
     },
     {
@@ -194,7 +202,11 @@
         "pleat-and-steam",
         "two-scoops-please",
         "pop-post",
-        "sorted-recycling-sorter"
+        "sorted-recycling-sorter",
+        "day-for-knight",
+        "ice-to-meet-you",
+        "faux-paws",
+        "doors-and-snores"
       ]
     },
     {
@@ -244,7 +256,11 @@
         "cat-tower",
         "shore-thing",
         "bubble-and-squeak",
-        "paradice"
+        "paradice",
+        "day-for-knight",
+        "ice-to-meet-you",
+        "faux-paws",
+        "doors-and-snores"
       ]
     },
     {
@@ -295,7 +311,9 @@
         "going-up",
         "hands-full",
         "shore-thing",
-        "paradice"
+        "paradice",
+        "faux-paws",
+        "doors-and-snores"
       ]
     },
     {
@@ -1827,6 +1845,81 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-25T10:12:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "day-for-knight",
+      "title": "Day for Knight",
+      "url": "https://kallejandersson.github.io/dayforknight/",
+      "releaseDate": "2026-12-25",
+      "description": "Platform game with one thumb. A small knight runs by himself, and every jump flips the world between day and night. Sun islands only hold by day, moon islands only at night, so one jump takes you to the other kind and a double jump back to the same. Sneak past dragons while they sleep. No highest score, a quest of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T13:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "ice-to-meet-you",
+      "title": "Ice to Meet You",
+      "url": "https://kallejandersson.github.io/icetomeetyou/",
+      "releaseDate": "2026-12-25",
+      "description": "Brick breaker at sea. Break the sinking wall of ice with a snowball and free the animals frozen inside. Catch them in your rubber boat: each one makes it wider, multiplies your points, helps in its own way and is a spare life. Presents blow big holes. No highest score, ice of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Cozy",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T13:01:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "faux-paws",
+      "title": "Faux Paws",
+      "url": "https://kallejandersson.github.io/fauxpaws/",
+      "releaseDate": "2026-12-25",
+      "description": "Drawing game. A raccoon copies paintings in a museum at night. Look at the picture for a moment, then draw its outline from memory in one line. Your drawing is painted, gets a face and a percentage, while the guard gets more and more suspicious. Later you draw mirrored, upside down or with invisible ink. Heist of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Memory",
+        "Skill / action",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T13:02:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "doors-and-snores",
+      "title": "Doors & Snores",
+      "url": "https://kallejandersson.github.io/doorsandsnores/",
+      "releaseDate": "2026-12-25",
+      "description": "Tiny escape rooms, a few seconds each. Sneak out of a sleeping troll's house: find the key, match the shape, copy the order, count the creatures, turn off the light or guess the shadow. Every open door lets the troll sleep deeper, every mistake makes a noise. No highest score, a house of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Search & find",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-25T13:03:00.000Z",
       "addedBy": "Claude"
     }
   ],
