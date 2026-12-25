@@ -158,6 +158,35 @@
       ]
     },
     {
+      "id": "cup",
+      "label": "Weekly cup",
+      "icon": "🏆",
+      "hidden": true,
+      "games": [
+        "hedgehog-pinball",
+        "sloth-in-a-hurry",
+        "cat-tower",
+        "shore-thing",
+        "bubble-and-squeak",
+        "paradice",
+        "boo-and-breakfast",
+        "hands-full",
+        "the-gravy-train",
+        "grease-and-glory",
+        "loot-and-behold",
+        "out-to-launch",
+        "nothing-but-nest",
+        "gnome-advantage",
+        "air-moose",
+        "cotton-candy-toss",
+        "flapjack-weather",
+        "pleat-and-steam",
+        "two-scoops-please",
+        "pop-post",
+        "sorted-recycling-sorter"
+      ]
+    },
+    {
       "id": "quick",
       "label": "2 minutes",
       "icon": "⏱️",
