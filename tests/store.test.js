@@ -398,6 +398,11 @@ test('continue playing: the latest games first, only ones on the list', () => {
   assert.deepStrictEqual(S.recentGames(d, {}), []);
 });
 
+test('own arcade: every game with a world board can be picked', () => {
+  const d = { games: [{ id: 'a', url: 'https://kallejandersson.github.io/a/' }, { id: 'squeaky-peek-party', url: 'https://kallejandersson.github.io/peekparty/' }, { id: 'c', url: 'https://example.com/' }] };
+  assert.deepStrictEqual(S.hallGames(d).map(g => g.id), ['a']);
+});
+
 test('daily challenges: six a day for everyone, streaks are always there', () => {
   const ids = Array.from({ length: 20 }, (_, i) => 'g' + i);
   const d = S.normalize({ games: ids.map(id => ({ id, title: id, mobile: id === 'g3' ? 'no' : 'yes', url: 'https://kallejandersson.github.io/' + id + '/' })),
