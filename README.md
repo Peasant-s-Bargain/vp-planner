@@ -1,6 +1,6 @@
 # Game Planner
 
-Live at https://peasant-s-bargain.github.io/vp-planner/
+Live at https://peasant-s-bargain.github.io/arcade/
 
 Rank, prioritise, rate, categorise and comment on Kalle's games together.
 
