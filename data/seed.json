@@ -119,7 +119,10 @@
     "picnic-pack",
     "one-plank-short",
     "to-dye-for",
-    "spice-shelf"
+    "spice-shelf",
+    "conga-tulations",
+    "bear-minimum",
+    "crumbs-after-dark"
   ],
   "pictures": [
     "fireworks",
@@ -176,7 +179,10 @@
         "day-for-knight",
         "ice-to-meet-you",
         "faux-paws",
-        "doors-and-snores"
+        "doors-and-snores",
+        "conga-tulations",
+        "bear-minimum",
+        "crumbs-after-dark"
       ]
     },
     {
@@ -231,7 +237,10 @@
         "out-to-launch",
         "nothing-but-nest",
         "gnome-advantage",
-        "air-moose"
+        "air-moose",
+        "conga-tulations",
+        "bear-minimum",
+        "crumbs-after-dark"
       ]
     },
     {
@@ -276,7 +285,10 @@
         "day-for-knight",
         "ice-to-meet-you",
         "faux-paws",
-        "doors-and-snores"
+        "doors-and-snores",
+        "conga-tulations",
+        "bear-minimum",
+        "crumbs-after-dark"
       ]
     },
     {
@@ -332,7 +344,10 @@
         "faux-paws",
         "doors-and-snores",
         "kernel-panic",
-        "to-dye-for"
+        "to-dye-for",
+        "conga-tulations",
+        "bear-minimum",
+        "crumbs-after-dark"
       ]
     },
     {
@@ -389,7 +404,8 @@
         "shore-thing",
         "paradice",
         "faux-paws",
-        "doors-and-snores"
+        "doors-and-snores",
+        "bear-minimum"
       ]
     },
     {
@@ -1971,6 +1987,60 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-26T00:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "conga-tulations",
+      "title": "Conga-tulations",
+      "url": "https://kallejandersson.github.io/congatulations/",
+      "releaseDate": "2026-12-26",
+      "description": "Snake as a dance party. Lead a conga line around the ballroom, it grows with every guest and each one is worth more than the one in front. Friends of the same kind side by side count double. The points only count once the whole line has danced out to a taxi, so how long do you dare to wait? Faster music, tables and waiters make it harder. No highest score, a party of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-26T19:45:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "bear-minimum",
+      "title": "Bear Minimum",
+      "url": "https://kallejandersson.github.io/bearminimum/",
+      "releaseDate": "2026-12-26",
+      "description": "Minesweeper that never ends. A mole digs down through soil where bears sleep, and the numbers tell how many are near. Tuck in the bears you have found to make your sack worth more, and save it before you wake one up. The deeper, the more each tile is worth, but the lamp is burning down. No highest score, a dig of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-26T19:46:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "crumbs-after-dark",
+      "title": "Crumbs After Dark",
+      "url": "https://kallejandersson.github.io/crumbsafterdark/",
+      "releaseDate": "2026-12-26",
+      "description": "Maze chase in a museum at night. A mouse steals cake while the guards hunt it. Turn off the lights and the guards only see what their torches shine on, and everything you eat counts double, but you hardly see anything either. A sheet makes you the ghost of the museum. No highest score, a night of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-26T19:47:00.000Z",
       "addedBy": "Claude"
     }
   ],
