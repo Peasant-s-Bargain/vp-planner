@@ -1,4 +1,4 @@
-// The arcade without internet (players' page, peasant-s-bargain.github.io/vp-planner/).
+// The arcade without internet (players' page, peasant-s-bargain.github.io/arcade/).
 // Everything is asked from the network first, so a new version always shows at once. Without a connection, or when
 // it takes more than WAIT, the copy kept from last time is used. The games are on another address and keep themselves
 // there (sw.js and shared/offline.js in the site repo).
