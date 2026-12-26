@@ -121,6 +121,16 @@
     "to-dye-for",
     "spice-shelf"
   ],
+  "pictures": [
+    "fireworks",
+    "lighthouse",
+    "balloons",
+    "treehouse",
+    "skywhale",
+    "train",
+    "robotgarden",
+    "moonarcade"
+  ],
   "shelves": [
     {
       "id": "daily",
@@ -1971,6 +1981,7 @@
     "hedgelight",
     "soup-delivery-gp",
     "faux-paws",
+    "mazejogger",
     "two-scoops-please",
     "flapjack-weather",
     "night-bus",
@@ -1979,7 +1990,6 @@
     "hands-full",
     "the-gravy-train",
     "cat-tower",
-    "day-for-knight",
-    "ice-to-meet-you"
+    "day-for-knight"
   ]
 }
