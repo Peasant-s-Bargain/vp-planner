@@ -48,8 +48,8 @@
     "find-dermot-2",
     "the-river-turtle",
     "cotton-candy-toss",
-    "yeet-the-teeth",
     "flapjack-weather",
+    "yeet-the-teeth",
     "ferry-tales",
     "night-bus",
     "trickle-and-bloom",
@@ -113,21 +113,15 @@
     "out-to-launch",
     "nothing-but-nest",
     "bubble-and-squeak",
+    "day-for-knight",
+    "ice-to-meet-you",
     "who-flops-first",
     "picnic-pack",
     "one-plank-short",
-    "day-for-knight",
-    "ice-to-meet-you",
     "to-dye-for",
     "spice-shelf"
   ],
   "shelves": [
-    {
-      "id": "start",
-      "label": "Today's suggestions",
-      "icon": "⭐",
-      "games": []
-    },
     {
       "id": "daily",
       "label": "Today's challenges",
@@ -1903,30 +1897,22 @@
       "addedBy": "Claude"
     }
   ],
-  "suggested": {
-    "2026-12-26": [
-      "before-the-tide",
-      "spice-shelf",
-      "sixty-four-golden-discs",
-      "cafe-regulars",
-      "the-peasants-bargain",
-      "who-flops-first"
-    ],
-    "2026-12-27": [
-      "before-the-tide",
-      "the-gravy-train",
-      "sock-line",
-      "bubble-and-squeak",
-      "tiny-truss-co",
-      "to-dye-for"
-    ],
-    "2026-12-28": [
-      "ferry-tales",
-      "dust-bunny",
-      "tiny-truss-co",
-      "fossiljakt",
-      "little-big-bang",
-      "mazejogger"
-    ]
-  }
+  "lately": [
+    "find-dermot",
+    "kernel-panic",
+    "pop-post",
+    "hedgelight",
+    "soup-delivery-gp",
+    "faux-paws",
+    "two-scoops-please",
+    "flapjack-weather",
+    "night-bus",
+    "boo-and-breakfast",
+    "hands-full",
+    "the-gravy-train",
+    "cat-tower",
+    "day-for-knight",
+    "ice-to-meet-you",
+    "to-dye-for"
+  ]
 }
