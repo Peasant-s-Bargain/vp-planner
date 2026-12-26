@@ -89,6 +89,7 @@
     "faux-paws",
     "drawbridge-rush",
     "sixty-four-golden-discs",
+    "sneeze-rocket",
     "the-queens-garden",
     "loppisladan",
     "burrow",
@@ -100,7 +101,6 @@
     "cat-tower",
     "shore-thing",
     "kernel-panic",
-    "sneeze-rocket",
     "jam-jar-jumble",
     "fossiljakt",
     "dust-bunny",
@@ -1984,12 +1984,12 @@
     "mazejogger",
     "two-scoops-please",
     "flapjack-weather",
+    "sneeze-rocket",
     "night-bus",
     "grandmas-quilt",
     "boo-and-breakfast",
     "hands-full",
     "the-gravy-train",
-    "cat-tower",
-    "day-for-knight"
+    "cat-tower"
   ]
 }
