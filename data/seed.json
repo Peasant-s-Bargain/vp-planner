@@ -122,7 +122,10 @@
     "spice-shelf",
     "conga-tulations",
     "bear-minimum",
-    "crumbs-after-dark"
+    "crumbs-after-dark",
+    "bank-holiday",
+    "all-in-one-basket",
+    "milky-wash"
   ],
   "pictures": [
     "fireworks",
@@ -182,7 +185,10 @@
         "doors-and-snores",
         "conga-tulations",
         "bear-minimum",
-        "crumbs-after-dark"
+        "crumbs-after-dark",
+        "bank-holiday",
+        "all-in-one-basket",
+        "milky-wash"
       ]
     },
     {
@@ -240,7 +246,10 @@
         "air-moose",
         "conga-tulations",
         "bear-minimum",
-        "crumbs-after-dark"
+        "crumbs-after-dark",
+        "bank-holiday",
+        "all-in-one-basket",
+        "milky-wash"
       ]
     },
     {
@@ -288,7 +297,10 @@
         "doors-and-snores",
         "conga-tulations",
         "bear-minimum",
-        "crumbs-after-dark"
+        "crumbs-after-dark",
+        "bank-holiday",
+        "all-in-one-basket",
+        "milky-wash"
       ]
     },
     {
@@ -347,7 +359,10 @@
         "to-dye-for",
         "conga-tulations",
         "bear-minimum",
-        "crumbs-after-dark"
+        "crumbs-after-dark",
+        "bank-holiday",
+        "all-in-one-basket",
+        "milky-wash"
       ]
     },
     {
@@ -405,7 +420,8 @@
         "paradice",
         "faux-paws",
         "doors-and-snores",
-        "bear-minimum"
+        "bear-minimum",
+        "bank-holiday"
       ]
     },
     {
@@ -2041,6 +2057,60 @@
       "ratings": {},
       "comments": [],
       "addedAt": "2026-12-26T19:47:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "bank-holiday",
+      "title": "Bank Holiday",
+      "url": "https://kallejandersson.github.io/bankholiday/",
+      "releaseDate": "2026-12-26",
+      "description": "Pack the hold of a holiday plane with suitcases, surfboards and giraffes. A full shelf sends every bag that touches it down the belt. But the plane tips every few bags, and then everything slides to one side: it can ruin your shelves or fill them for you, and those count three times. Faster and stranger luggage for every landing. No highest score, a flight of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Puzzle",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-26T21:00:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "all-in-one-basket",
+      "title": "All in One Basket",
+      "url": "https://kallejandersson.github.io/allinonebasket/",
+      "releaseDate": "2026-12-26",
+      "description": "Crossing the road with a basket on your head. The hen picks up as many eggs as you dare and sells them on the other side. Every egg is worth more than the one before, but makes the hen slower, and a bump breaks them all. Tractors, ice cream vans, racing cars, trains, and a fox behind you. No highest score, a road of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-26T21:01:00.000Z",
+      "addedBy": "Claude"
+    },
+    {
+      "id": "milky-wash",
+      "title": "Milky Wash",
+      "url": "https://kallejandersson.github.io/milkywash/",
+      "releaseDate": "2026-12-26",
+      "description": "A cat in a flying washing machine blows bubbles at lost laundry in space. Bundles split into smaller ones and then into socks. Two of a kind make a pair and raise your multiplier, but one odd sock too many and the washing line snaps. Mind the moths and the hot irons. No highest score, a wash of the day, badges and a world leaderboard.",
+      "status": "Playable",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Skill / action",
+        "Endless"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedAt": "2026-12-26T21:02:00.000Z",
       "addedBy": "Claude"
     }
   ],
