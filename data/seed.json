@@ -170,6 +170,44 @@
       ]
     },
     {
+      "id": "battle",
+      "label": "Squad battles",
+      "icon": "⚔️",
+      "hidden": true,
+      "games": [
+        "hedgehog-pinball",
+        "sloth-in-a-hurry",
+        "cat-tower",
+        "shore-thing",
+        "bubble-and-squeak",
+        "paradice",
+        "day-for-knight",
+        "ice-to-meet-you",
+        "faux-paws",
+        "doors-and-snores",
+        "dust-bunny",
+        "fish-in-a-fish",
+        "backseat-grandma",
+        "little-big-bang",
+        "moo-meets-quack",
+        "royal-flush",
+        "to-dye-for",
+        "udda-ut"
+      ]
+    },
+    {
+      "id": "sudden",
+      "label": "Squad battles: the game after a tie",
+      "icon": "⚡",
+      "hidden": true,
+      "games": [
+        "fish-in-a-fish",
+        "dust-bunny",
+        "sloth-in-a-hurry",
+        "doors-and-snores"
+      ]
+    },
+    {
       "id": "cup",
       "label": "Weekly cup",
       "icon": "🏆",
